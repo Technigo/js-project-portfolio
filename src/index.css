@@ -1,4 +1,32 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background: pink;
-  color: hotpink;
+  background: #fbf7ef;
+  color: black;
+  padding: 16px;
+  margin: 0;
+}
+
+h1,
+h2 {
+  color: #bc4749;
+  font-family: "Montserrat", sans-serif;
+}
+
+h3,
+p,
+li {
+  font-family: Hind;
+}
+
+p {
+  margin: 0;
 }
