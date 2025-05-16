@@ -1,28 +1,59 @@
 {
   "projects": [
     {
-      "name": "Business site",
-      "image": "https://images.unsplash.com/photo-1557008075-7f2c5efa4cfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2497&q=80",
+      "name": "Small business site - a mouthful guide",
+      "image": "/images/mouthful-guide-desktop.webp",
+      "imagePhone": "/images/mouthful-guide-phone.webp",
       "tags": [
         "HTML5",
         "CSS3",
         "JavaScript"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://mouthful-guide.netlify.app/",
+      "github": "https://github.com/Idahel/js-project-business-site",
+      "description": "Your go-to guide for my favorite recipes and restaurants! This app is fully responsive, ensuring a great experience on any screen size. Navigate easily, explore recommendations in a clean layout, and interact with features like a detailed form and a mobile menu."
     },
     {
-      "name": "Weather app",
-      "image": "https://images.unsplash.com/photo-1520792532857-293bd046307a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2370&q=80",
+      "name": "Accessibility Quiz",
+      "image": "/images/quiz-app-desktop.webp",
+      "imagePhone": "/images/quiz-app-phone.webp",
       "tags": [
         "HTML5",
         "CSS3",
-        "JavaScript",
-        "TypeScript",
-        "APIs"
+        "WCAG",
+        "JavaScript"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://js-project-accessibility-on.netlify.app/",
+      "github": "https://github.com/Idahel/accessibility-quiz",
+      "description": "An interactive accessibility quiz. It’s designed to be as accessible as possible for all users and to serve as a learning tool. We’ve included semantic HTML, keyboard navigation, ARIA roles, and good color contrast to support screen readers and other assistive tech."
+    },
+    {
+      "name": "Weather App",
+      "image": "/images/weather-app-desktop.webp",
+      "imagePhone": "/images/weather-app-phone.webp",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "TypeScript",
+        "API"
+      ],
+      "netlify": "https://weather-fire.netlify.app/",
+      "github": "https://github.com/Idahel/weather-app",
+      "description": "Stay ahead of the weather with this app built in TypeScript. Fetching data from a weather API, it provides current conditions (temperature, description) and a 4-day forecast. Search for cities or use your current location for instant weather information."
+    },
+    {
+      "name": "A Recipe App",
+      "image": "/images/recipe-app-desktop.webp",
+      "imagePhone": "/images/recipe-app-phone.webp",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "API",
+        "JavaScript"
+      ],
+      "netlify": "https://gorgeous-tulumba-a572a2.netlify.app/",
+      "github": "https://github.com/Idahel/js-project-recipe-library",
+      "description": "Fetching real-time data from Spoonacular, you can explore a wide variety of dishes. Filter and sort recipes to perfectly match your preferences, or get inspired by a random selection. Includes step-by-step instructions and a responsive design for all devices."
     }
   ]
 }
