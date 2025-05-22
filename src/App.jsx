@@ -1,8 +1,20 @@
+import "./index.css"
+import { Header } from "./sections/Header"
+import { Contacts } from "./sections/Contacts"
+import { FeaturedProjects } from "./sections/FeaturedProjects"
+import { Skills } from "./sections/Skills"
+import { Tech } from "./sections/Tech"
+
+
 export const App = () => {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+      <Header />
+      <Tech />
+      <FeaturedProjects />
+      <Skills />
+      <Contacts />
+
     </>
   )
 }
