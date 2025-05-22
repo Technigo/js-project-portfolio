@@ -1,4 +1,30 @@
+/* Återställ webbläsarens standardmarginaler och padding */
+html,
 body {
-  background: pink;
-  color: hotpink;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+  background-color: white;
+  color: black;
+}
+
+/* Se till att alla element ärver box-sizing korrekt */
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+/* App wrapper – tar upp hela höjden om du behöver det */
+.app {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Ta bort onödig scroll */
+section {
+  overflow-x: hidden;
 }
