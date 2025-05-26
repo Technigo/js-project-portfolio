@@ -10,10 +10,9 @@ const TechSection = () => {
     <StyledSection theme={darkTheme}>
       <Heading title="Tech" />
       <TextContentStyle>
-        <Paragraph align="center" children="HTML, CSS, Flexbox, JavaScript, ES6,
-        JSX, React, React Hooks, Node.js,
-        Mongo DB, Java, Python, Web Accessibility, APIs,
-        mob-programming, pair-programming, GitHub."/>
+        <Paragraph
+          align="center"
+          children="HTML, CSS, Flexbox, JavaScript ES6, Typescript, React, React Hooks, React Router, Tailwind CSS, Styled Components, Zustand, JSX, Node.js, Mongo DB, Express.js, Java, Python, Web Accessibility, APIs, mob-programming, pair-programming, GitHub." />
       </TextContentStyle>
     </StyledSection>
   )
