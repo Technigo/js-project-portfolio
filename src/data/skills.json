@@ -6,10 +6,13 @@
         "HTML5",
         "CSS3",
         "JavaScript ES6",
+        "TypeScript",
         "React",
+        "Zustand",
+        "TailwindCSS",
+        "Styled Components",
         "Java",
         "Python",
-        "Styled Components",
         "Github"
       ]
     },
@@ -24,7 +27,10 @@
     {
       "name": "Upcoming",
       "skills": [
-        "Node.js"
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "MonGoose",
       ]
     },
     {
