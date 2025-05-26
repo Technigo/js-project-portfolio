@@ -3,7 +3,7 @@
     {
       "name": "Done-ly To-Do App",
       "description": "Done-ly is a responsive and accessible to-do list application built with React, Zustand, and TypeScript, designed to offer a smooth and focused task management experience. Users can add, complete, and remove tasks, view live task counts, and filter their tasks by status (all, completed, or uncompleted). The app includes thoughtful UI features like dynamic empty states, scrollable task lists, and inputs that grow with the content. With a mobile-first layout, semantic HTML, and a strong emphasis on clean code and user experience, Done-ly showcases my ability to build modern, maintainable frontend applications using strongly typed logic and real-world functionality",
-      "image": "assets/movie.webp",
+      "image": "assets/note-background.webp",
       "tags": [
         "HTML5",
         "TailwindCSS",
