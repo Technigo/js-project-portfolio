@@ -1,28 +1,135 @@
 {
   "projects": [
     {
-      "name": "Business site",
-      "image": "https://images.unsplash.com/photo-1557008075-7f2c5efa4cfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2497&q=80",
+      "name": "First project",
+      "id": 1,
+      "image": "../assets/business-site.png",
+      "altText": "Business Site Thumbnail",
       "tags": [
         "HTML5",
         "CSS3",
         "JavaScript"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://starlight-unicorn-rentals.netlify.app/",
+      "github": "https://github.com/mimmi-eriksson/js-project-business-site",
+      "description": "My first web project created to learn the basics of responsive web design, CSS Grid and Flexbox layout, and DOM manipulation."
     },
     {
-      "name": "Weather app",
-      "image": "https://images.unsplash.com/photo-1520792532857-293bd046307a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2370&q=80",
+      "name": "Recipe App",
+      "id": 2,
+      "image": "../assets/recipe-app.png",
+      "altText": "Recipe App Thumbnail",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "API"
+      ],
+      "netlify": "https://mimmis-recipe-library.netlify.app/",
+      "github": "https://github.com/mimmi-eriksson/js-project-recipe-library",
+      "description": "A functional recipe app that fetches recipes from an API and let users find recipes based on different filters and sorting options."
+    },
+    {
+      "name": "Weather App",
+      "id": 3,
+      "image": "../assets/weather-app.png",
+      "altText": "Weather App Thumbnail",
       "tags": [
         "HTML5",
         "CSS3",
         "JavaScript",
         "TypeScript",
-        "APIs"
+        "API"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://rainchecker.netlify.app/",
+      "github": "https://github.com/mimmi-eriksson/js-project-weather-app",
+      "description": "A working weather app that fetches data from a weather API to display today's weather and a 5-day forecast. Includes a search bar where the user can search for a specific city."
+    },
+    {
+      "name": "Web Accessibility Quiz",
+      "id": 4,
+      "image": "../assets/accessibility-quiz.png",
+      "altText": "Web Accessibility Quiz Thumbnail",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "WCAG"
+      ],
+      "netlify": "https://web-accessibility-quiz.netlify.app/",
+      "github": "https://github.com/mimmi-eriksson/js-project-accessibility",
+      "description": "A quiz about web accessibility where common accessibility guidelines were followed. The site is user-friendly and works for everyone, including those using screen readers, keyboards, and other assistive technologies."
+    },
+    {
+      "name": "Portfolio",
+      "id": 5,
+      "image": "../assets/portfolio.png",
+      "altText": "Portfolio Thumbnail",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React",
+        "Styled Components"
+      ],
+      "netlify": "https://mimmi-eriksson.netlify.app/",
+      "github": "https://github.com/mimmi-eriksson/js-project-portfolio",
+      "description": "The website you are looking at right now. Built in React and styled using the CSS library Styled Components."
+    },
+    {
+      "name": "Happy Thoughts",
+      "id": 6,
+      "image": "../assets/happy-thoughts.png",
+      "altText": "Happy Thoughts Thumbnail",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React",
+        "React hooks",
+        "TailwindCSS",
+        "API"
+      ],
+      "netlify": "https://think-happy.netlify.app/",
+      "github": "https://github.com/mimmi-eriksson/js-project-happy-thoughts",
+      "description": "A small messaging app built in React to learn useState and useEffect hooks. The app fetches and posts messages to an API. Styled using tailwindCSS."
+    },
+    {
+      "name": "Movie App",
+      "id": 7,
+      "image": "../assets/movies.png",
+      "altText": "Movie App Thumbnail",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React",
+        "React hooks",
+        "React Router",
+        "TailwindCSS",
+        "API"
+      ],
+      "netlify": "https://movieblaster.netlify.app/",
+      "github": "https://github.com/mimmi-eriksson/js-project-movies",
+      "description": "A dynamic multi-page application built in React and using React Router. The app displays a page with a list movies fetched from an external API, and then links to a movie detail page when when a movie is clicked."
+    },
+    {
+      "name": "To Do App",
+      "id": 8,
+      "image": "../assets/todo.png",
+      "altText": "To Do App Thumbnail",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "TailwindCSS",
+        "Zustand"
+      ],
+      "netlify": "https://task-completed.netlify.app/",
+      "github": "https://github.com/mimmi-eriksson/js-project-todo",
+      "description": "A to do app build in React using Zustand for state management. Users are able to add and remove tasks, list tasks, and toggle whether a task is done or not."
     }
   ]
 }

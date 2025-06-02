@@ -1,0 +1,42 @@
+{
+  "skills": [
+    {
+      "title": "Code",
+      "skills": [
+        "HTML5",
+        "CSS3",
+        "Javascript ES6",
+        "Typescript",
+        "React",
+        "Python"
+      ]
+    },
+    {
+      "title": "Toolbox",
+      "skills": [
+        "Figma",
+        "Slack",
+        "GitHub",
+        "Git",
+        "Postman"
+      ]
+    },
+    {
+      "title": "Upcoming",
+      "skills": [
+        "Node.js",
+        "Mongo DB"
+      ]
+    },
+    {
+      "title": "Other",
+      "skills": [
+        "Agile methodology",
+        "Project management",
+        "Teamwork",
+        "Analysis",
+        "Problem solving"
+      ]
+    }
+  ]
+}
