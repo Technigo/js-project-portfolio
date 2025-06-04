@@ -1,8 +1,23 @@
+import { Nav } from "./sections/Nav"
+import { Header } from "./sections/Header"
+import { Projects } from "./sections/Projects"
+import { Skills } from "./sections/Skills"
+import { Footer } from "./sections/Footer"
+
+
 export const App = () => {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+      <Nav />
+      <Header />
+      <main>
+
+        <Projects />
+        <Skills />
+
+
+      </main>
+      <Footer />
     </>
   )
 }
