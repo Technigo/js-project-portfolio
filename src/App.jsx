@@ -1,8 +1,31 @@
-export const App = () => {
+import projects from "./data/projects.json"
+import skills from "./data/skills.json"
+import articles from "./data/articles.json"
+import FeaturedProjects from "./sections/FeaturedProjects"
+import Footer from "./sections/Footer"
+import Header from "./sections/Header"
+import Skills from "./sections/Skills"
+import Tech from "./sections/Tech"
+import Reflections from "./sections/Reflections"
+import { GlobalStyle } from "./styles/GlobalStyle"
+import { ThemeProvider } from "styled-components"
+import { theme } from "./styles/theme"
+
+const App = () => {
   return (
-    <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
-    </>
+    <ThemeProvider theme={theme}>
+    <GlobalStyle />
+      <Header />
+      <Tech />
+      <FeaturedProjects 
+        projects={projects.projects} />
+        <Skills 
+          skills={skills.skills}/>
+      <Reflections 
+        articles={articles.articles}/>
+      <Footer />
+    </ThemeProvider>
   )
 }
+
+export default App

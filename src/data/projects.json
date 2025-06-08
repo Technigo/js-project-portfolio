@@ -1,19 +1,9 @@
 {
   "projects": [
     {
-      "name": "Business site",
-      "image": "https://images.unsplash.com/photo-1557008075-7f2c5efa4cfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2497&q=80",
-      "tags": [
-        "HTML5",
-        "CSS3",
-        "JavaScript"
-      ],
-      "netlify": "link",
-      "github": "link"
-    },
-    {
       "name": "Weather app",
-      "image": "https://images.unsplash.com/photo-1520792532857-293bd046307a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2370&q=80",
+      "bio": "An interactive weather app that fetches current API data for today and a 4-day forecast. The app theme shifts with the time of day from daytime to nighttime colors and icons using Typescript/Javascript. ",
+      "image": "/images/weather-app.png",
       "tags": [
         "HTML5",
         "CSS3",
@@ -21,8 +11,48 @@
         "TypeScript",
         "APIs"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://wind1weatherapp.netlify.app",
+      "github": "https://github.com/govargas/js-project-weather-app"
+    },
+    {
+      "name": "Accessibility For All",
+      "bio": "An easy to navigate, WCAG [AAA] rated site design, that offers users a quick and informative quiz on accessibility-friendly, aka a11y, guidelines.",
+      "image": "/images/a11y-app.png",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessibility"
+      ],
+      "netlify": "https://teamwind1.netlify.app",
+      "github": "https://github.com/Bianka2112/js-project-accessibility"
+    },
+    {
+      "name": "Recipe Library app",
+      "bio": "Simple and clean app for getting fresh recipe inspirations. Users can choose popular cuisine filters or sort by time to narrow the options, as well as a fun, random recipe button. Almost entirely Javascript-built for functionality and features. ",
+      "image": "/images/recipe-library-app.png",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "TypeScript",
+        "APIs"
+      ],
+      "netlify": "https://luminous-mandazi-4c7550.netlify.app/",
+      "github": "https://github.com/Bianka2112/js-project-recipe-library"
+    },
+    {
+      "name": "First self-coded project: The Stockholm Buzz",
+      "bio": "My original homemade, from scratch, business-inspired website fully coded with HTML and CSS and just a few tears (whether from joy, panic or relief remains a trade-secret). Updated to meet WCAG standards for an accessible user experience. ",
+      "image": "/images/stockholm-buzz-app.png",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessibility"
+      ],
+      "netlify": "https://thestockholmbuzz.netlify.app/",
+      "github": "https://github.com/Bianka2112/js-project-business-site"
     }
   ]
 }
