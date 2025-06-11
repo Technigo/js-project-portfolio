@@ -1,19 +1,82 @@
 {
+  "title": "Selected Projects",
   "projects": [
     {
-      "name": "Business site",
-      "image": "https://images.unsplash.com/photo-1557008075-7f2c5efa4cfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2497&q=80",
+      "name": "Todo App",
+      "image": "todo-app.png",
+      "description": "A Todo app built with React. It allows users to add, delete, and mark tasks as completed. The app uses local storage to persist data.",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React.js",
+        "Zustand",
+        "Styled-components"
+      ],
+      "netlify": "https://alextodo-app.netlify.app/",
+      "github": "https://github.com/alex91-html/js-project-todo"
+    },
+    {
+      "name": "Docu Tabloid",
+      "image": "movies.png",
+      "description": "A documentary movide search app that allows users to search for documentaries, view details and rankings. Built with React, it uses the TMDB API to fetch data.",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React.js",
+        "React Router",
+        "APIs",
+        "Vite"
+      ],
+      "netlify": "https://alexmovieapp.netlify.app/",
+      "github": "https://github.com/alex91-html/js-project-movies"
+    },
+    {
+      "name": "Happy Thoughts App",
+      "image": "happy.png",
+      "description": "An app that allows users to share happy thoughts. It features a responsive design, a form for submitting thoughts, and a list of all submitted thoughts. Made with React and Tailwind CSS, using useState, useEffect and API.",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React.js",
+        "Tailwind CSS",
+        "APIs"
+      ],
+      "netlify": "https://happythoughtss.netlify.app/",
+      "github": "https://github.com/alex91-html/js-project-happy-thoughts"
+    },
+    {
+      "name": "Portfolio Site",
+      "image": "portfolio.png",
+      "description": "This is the current portfolio site, built with React and styled Components. It features a responsive design, smooth scrolling, and a clean layout.",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React.js",
+        "Styled Components"
+      ],
+      "netlify": "https://alex-codes-portfolio.netlify.app/",
+      "github": "https://github.com/alex91-html/js-project-portfolio"
+    },
+    {
+      "name": "Business site project",
+      "image": "business-site.png",
+      "description": "This project is a web project created to learn the basics of responsive web design, CSS Grid and Flexbox layout, and DOM manipulation.",
       "tags": [
         "HTML5",
         "CSS3",
         "JavaScript"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://designshop.netlify.app/",
+      "github": "https://github.com/alex91-html/js-project-business-site?tab=readme-ov-file"
     },
     {
       "name": "Weather app",
-      "image": "https://images.unsplash.com/photo-1520792532857-293bd046307a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2370&q=80",
+      "image": "weather-app.png",
+      "description": "This project is a responsive weather app built with TypeScript, fetching data from the OpenWeather API. It shows the current weather, temperature, sunrise and sunset times, plus a 4-day forecast, all styled to match a selected design mockup.",
       "tags": [
         "HTML5",
         "CSS3",
@@ -21,8 +84,34 @@
         "TypeScript",
         "APIs"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://watherrr.netlify.app/",
+      "github": "https://github.com/alex91-html/js-project-weather-app?tab=readme-ov-file"
+    },
+    {
+      "name": "Web Accessebility Quiz",
+      "image": "quiz-site.png",
+      "description": "A quiz about web accessibility where common accessibility guidelines were followed. The site is user-friendly and works for everyone, including those using screen readers, keyboards, and other assistive technologies.",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "WCAG"
+      ],
+      "netlify": "https://quiz-accessibility.netlify.app/",
+      "github": "https://github.com/alex91-html/js-project-accessibility/tree/main"
+    },
+    {
+      "name": "Recipe Library",
+      "image": "recipe-library.png",
+      "description": "A functional recipe app that fetches recipes from an API and let users find recipes based on different filters and sorting options.",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "APIs"
+      ],
+      "netlify": "https://jsrecipelibrary.netlify.app/",
+      "github": "https://github.com/alex91-html/js-project-recipe-library"
     }
   ]
 }

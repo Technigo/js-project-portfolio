@@ -1,8 +1,26 @@
+import React from "react";
+import { ThemeProvider } from "styled-components";
+import { GlobalStyle } from "./styles/GlobalStyle.jsx";
+import { theme } from "./styles/theme.js";
+
+import ProjectsSection from "./components/section-project/ProjectsSection.jsx";
+import HeroSection from "./components/section-hero/HeroSection.jsx";
+import InfoSection from "./components/section-info/InfoSection.jsx";
+import Navbar from "./components/common/Navbar.jsx";
+import CompanionSubtitle from "./components/common/CompanionSubtitle.jsx";
+
+
+
 export const App = () => {
   return (
-    <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
-    </>
-  )
-}
+    <ThemeProvider theme={theme}>
+      <CompanionSubtitle />
+      <GlobalStyle />
+      <Navbar />
+      <HeroSection id="hero-section" />
+      <ProjectsSection id="projects-section" />
+      <InfoSection id="info-section" />
+    </ThemeProvider >
+
+  );
+};

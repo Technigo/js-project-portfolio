@@ -1,0 +1,169 @@
+{
+  "skills": {
+    "title": "Skills",
+    "categories": {
+      "Code": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "ES6",
+        "React",
+        "Styled Components",
+        "GitHub",
+        "Node.js"
+      ],
+      "Tools": [
+        "Adobe Suite",
+        "Blender",
+        "VSC",
+        "After Effect",
+        "DaVinci Resolve",
+        "Figma",
+        "Slack"
+      ],
+      "Creative & Workflow": [
+        "Web Design and Development",
+        "Storytelling",
+        "Graphic Design",
+        "3D Animation",
+        "Motion Graphics",
+        "3D Modeling",
+        "Video Editing",
+        "Video creation",
+        "User interface design",
+        "Branding",
+        "Concept Development",
+        "Agile methodology",
+        "Mob programming",
+        "Pair programming",
+        "Teamwork"
+      ]
+    }
+  },
+  "tech": {
+    "title": "Tech",
+    "items": [
+      "HTML",
+      "CSS",
+      "Flexbox",
+      "JavaScript",
+      "ES6",
+      "React",
+      "Node.js",
+      "Web Accessibility",
+      "APIs",
+      "mob-programming",
+      "pair-programming",
+      "GitHub",
+      "Git"
+    ]
+  },
+  "hero": {
+    "title": "Hero Section",
+    "content": "Alexander Übelhör is a designer learning to code—currently studying full-stack web development while freelancing across design and motion graphics."
+  },
+  "about": {
+    "title": "About",
+    "content": "Currently, I'm expanding my skill set through the Technigo Web Development bootcamp, deepening my knowledge of front-end and full-stack development.\n\nMy journey began with Graphic Design, where I earned my BA at the Gerrit Rietveld Academy in Amsterdam. Subsequently, I started freelancing working across diverse formats: print design, digital layouts to motion graphics and short-form video while also working as an artist assistant.\n\nTools & technology has always been an area of interest and curiosity that I find strongly connected with the craft of design. The transition to web development feels natural—coding is another form of creative problem solving, and my design background can help me understand how users interact with interfaces. I'm looking forward to applying my newly acquired skills to the building of designs.\n\nRecently moved to Stockholm, I'm open to opportunities that let me combine my visual background with my growing development skills, whether as part of a collaborative team or on challenging solo projects. In addition to applied work, I continue a practice of personal and collaborative visual art and moving image work."
+  },
+  "services": {
+    "title": "Services",
+    "content": [
+      "Graphic Design",
+      "Web Development",
+      "Motion Graphics",
+      "3D Animation",
+      "Videography"
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "content": [
+      {
+        "school": "Technigo JavaScript Bootcamp",
+        "program": "Fullstack Web development."
+      },
+      {
+        "school": "Gerrit Rietveld Academie",
+        "program": "BA Art & Design, Graphic Design."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "text": "I’m always open to new projects and collaborations. If you have something in mind—or just want to connect—feel free to reach out.\n\nI’m happy to share my graphic design portfolio and a more detailed CV upon request.",
+    "email": "a.ubelhor@gmail.com",
+    "content": [
+      {
+        "name": "Are.na",
+        "link": "https://www.are.na/alexander-ubelhor/channels"
+      },
+      {
+        "name": "Instagram",
+        "link": "https://www.instagram.com/alex91.jpg/"
+      },
+      {
+        "name": "GitHub",
+        "link": "https://github.com/alex91-html"
+      },
+      {
+        "name": "LinkedIn",
+        "link": "https://www.linkedin.com/in/aubelhor/"
+      }
+    ]
+  },
+  "friends": {
+    "title": "Friends & Collaborators",
+    "content": [
+      {
+        "name": "Jurgis Lietunovas",
+        "link": "https://jurgis.info/"
+      },
+      {
+        "name": "Fabian Bergmark Näsman",
+        "link": "https://fabianbergmarknasman.com/?fbclid=PAZXh0bgNhZW0CMTEAAad6zNGzMPAU-W_ykPRKb53UgCW5Ih8JL9_R3lTH9XoljCN28cvyc2rAO7RGNg_aem_XaAjBoRSeyqNZp_euRzn7A"
+      },
+      {
+        "name": "Lova Ranung",
+        "link": "https://lovaranung.com/"
+      },
+      {
+        "name": "Matthew Lessner",
+        "link": "https://www.montelomax.com/"
+      },
+      {
+        "name": "Davide Tisato",
+        "link": "https://www.swissfilms.ch/en/person/davide-tisato/2fcf80ba1c1f4e7c9f5e98b56c4ae1e9"
+      },
+      {
+        "name": "Tisato_Sulzer Communication",
+        "link": "https://www.tisato-sulzer.com/"
+      }
+    ]
+  },
+  "clients": {
+    "title": "Clients",
+    "content": "I have had the pleasure of working with a diverse range of clients, from local businesses to international organizations. Here are some of the clients I've collaborated with:",
+    "names": [
+      "Avoidstreet (NL)",
+      "in_n_out_fragrances (NL)",
+      "Valextra (IT)",
+      "Tisato & Sulzer Communication Design (CH)",
+      "Studio fORMATS aND mECHANISMS (NL)",
+      "Studiox01 (IT)",
+      "Primer",
+      "Klarna",
+      "Voi (DK)",
+      "Amazon Music Italia (IT)",
+      "Stedelijk Museum (NL)",
+      "International Social Service (CH)",
+      "Ecran Mobile film production (CH)",
+      "Vendredi Films (FR)",
+      "European Documentary Network (NL)",
+      "filmmaker Davide Tisato (CH)",
+      "Artist Gabriel Lester (NL)",
+      "Artist Deniz Eroglu (NL)",
+      "Artist Golin (NL)"
+    ]
+  }
+}
