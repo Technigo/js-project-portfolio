@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Exploring the Future of Web Development",
+    "date": "01/04/2025",
+    "imageSrc": "/images/mywords_1.png",
+    "imageAlt": "Exploring the Future of Web Development",
+    "description": "An in-depth look at upcoming trends and technologies shaping the future of web development.",
+    "link": "#"
+  },
+  {
+    "id": 2,
+    "title": "The Art of Writing Clean Code",
+    "date": "10/04/2025",
+    "imageSrc": "/images/mywords_2.png",
+    "imageAlt": "The Art of Writing Clean Code",
+    "description": "Tips and strategies for writing clean, maintainable, and efficient code in modern development projects.",
+    "link": "#"
+  },
+  {
+    "id": 3,
+    "title": "Mastering React: Best Practices in 2025",
+    "date": "20/04/2025",
+    "imageSrc": "/images/mywords_3.png",
+    "imageAlt": "Mastering React: Best Practices",
+    "description": "A comprehensive guide to mastering React with best practices and patterns for 2025 and beyond.",
+    "link": "#"
+  }
+]
