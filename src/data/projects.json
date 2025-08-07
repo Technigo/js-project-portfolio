@@ -1,28 +1,95 @@
 {
   "projects": [
     {
+      "key": 1,
       "name": "Business site",
-      "image": "https://images.unsplash.com/photo-1557008075-7f2c5efa4cfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2497&q=80",
+      "image": "/projects/business_site.png",
+      "alt": "project's business site screenshot",
       "tags": [
         "HTML5",
         "CSS3",
         "JavaScript"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://js-buss-site-2025.netlify.app/",
+      "github": "https://github.com/Kasssiiii/js-project-business-site",
+      "about": "A static website listing properties for rent. Built with vanilla HTML, CSS, and JavaScript, this project showcases rental listings and provides basic interactivity for browsing."
     },
     {
-      "name": "Weather app",
-      "image": "https://images.unsplash.com/photo-1520792532857-293bd046307a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2370&q=80",
+      "key": 2,
+      "name": "Recipe Library",
+      "image": "/projects/recipe_library.png",
+      "alt": "project's recipe library screenshot",
       "tags": [
         "HTML5",
         "CSS3",
         "JavaScript",
-        "TypeScript",
         "APIs"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://js-recipe-libr.netlify.app/",
+      "github": "https://github.com/Kasssiiii/js-project-recipe-library",
+      "about": "A browser for cooking recipes using data from Spoonacular API. The app allows users to filter, sort, and explore sample recipes using vanilla HTML, CSS, and JavaScript."
+    },
+    {
+      "key": 3,
+      "name": "Weather App",
+      "image": "/projects/weather_app.png",
+      "alt": "weather app screenshot",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "APIs",
+        "Team Project"
+      ],
+      "netlify": "https://nordicweatherapp.netlify.app/",
+      "github": "https://github.com/JasminHed/newjs-project-weather-app",
+      "about": "A modern weather application that provides current conditions and a 4-day forecast for cities worldwide. Built using OpenWeatherMap API and JavaScript, this group project helped me learn how to work with external APIs, handle JSON data, manage loading/error states, and create a clean responsive layout."
+    },
+    {
+      "key": 4,
+      "name": "Accessibility Site",
+      "image": "/projects/accessibility_site.png",
+      "alt": "accessibility site screenshot",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessibility",
+        "Team Project"
+      ],
+      "netlify": "https://teamwind1.netlify.app/",
+      "github": "https://github.com/Bianka2112/js-project-accessibility",
+      "about": "A website focused on demonstrating best practices in web accessibility. This group project includes semantic HTML, keyboard navigation, proper contrast ratios, and ARIA roles to ensure inclusive user experience. Also features a quiz about web accessibility."
+    },
+    {
+      "key": 5,
+      "name": "Movie Browser",
+      "image": "/projects/movie_browser.png",
+      "alt": "movie browser screenshot",
+      "tags": [
+        "React",
+        "JavaScript",
+        "APIs",
+        "CSS3"
+      ],
+      "netlify": "https://movies-js-kasia.netlify.app//",
+      "github": "https://github.com/Kasssiiii/js-project-movies",
+      "about": "A movie browsing app using data from The Movie Database (TMDb) API. Built with React, the app displays currently playing movies in cinemas and allows users to explore popular titles with a responsive, modern UI."
+    },
+    {
+      "key": 6,
+      "name": "Happy Thoughts",
+      "image": "/projects/happy_thoughts.png",
+      "alt": "happy thoughts screenshot",
+      "tags": [
+        "React",
+        "JavaScript",
+        "CSS3",
+        "APIs"
+      ],
+      "netlify": "https://happy-thoughts-js.netlify.app/",
+      "github": "https://github.com/Kasssiiii/js-project-happy-thoughts",
+      "about": "A Twitter-style web app for posting positive messages. Users can sign in and share happy thoughts publicly. Built with React and a custom API, the project focuses on state management, forms, and real-time updates."
     }
   ]
 }

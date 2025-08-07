@@ -1,8 +1,29 @@
+import { Introduction } from "./components/about/Introduction";
+import { Tech } from "./components/Tech";
+import { Projects } from "./components/projects/Projects";
+import { Skills } from "./components/Skills";
+import { Contact } from "./components/about/Contact";
+import { Footer } from "./components/Footer";
+
+import { styled } from "styled-components";
+
+const StyledDiv = styled.div`
+  body {
+    margin: 0;
+  }
+`;
+
 export const App = () => {
   return (
-    <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
-    </>
-  )
-}
+    <StyledDiv>
+      <main>
+        <Introduction />
+        <Tech />
+        <Projects />
+        <Skills />
+        <Contact />
+      </main>
+      <Footer />
+    </StyledDiv>
+  );
+};
