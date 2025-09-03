@@ -1,0 +1,235 @@
+{
+  "intro": {
+    "heading": "Hi there, I'm Cathi!",
+    "subheading": "An open-minded and curious developer"
+  },
+
+  "headerSection": {
+    "heading": "The Crash Course about me",
+    "text": "I am a curious and open-minded developer with a background in sales and customer service. I enjoy creativity and really love to think outside the box. Throw in a splash of color, cool animations, a touch of playfulness and a pinch of humor and thats what you’ll get from me in a future collaboration.",
+    "email": "cathrineohlsson@live.se",
+    "mailtoText": "Email me!",
+    "nav": [
+      { "label": "WHAT I DO", "href": "#what-i-do" },
+      { "label": "PROJECTS", "href": "#projects" },
+      { "label": "ABOUT ME", "href": "#about-me" },
+      { "label": "CONTACT", "href": "#contact" }
+    ]
+  },
+
+  "tech": {
+    "heading": "Tech",
+    "items": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "ES6",
+      "JSX",
+      "React",
+      "React Hooks",
+      "Node.js",
+      "TypeScript",
+      "Mongo DB",
+      "WCAG",
+      "Web Accessibility",
+      "API:s",
+      "Git"
+    ]
+  },
+
+  "projectsSection": {
+    "heading": "Featured Projects",
+    "projects": [
+      {
+        "name": "Todo List",
+        "image": "/todolist.png",
+        "text": "A responsive and accessible task manager built with React, Zustand, and styled-components. Users can add, complete, star, and delete tasks. All data is persisted using localStorage. Designed mobile-first and optimized for accessibility.",
+        "tags": ["HTML", "CSS", "React", "Zustand"],
+        "buttons": [
+          {
+            "label": "Live demo",
+            "type": "demo",
+            "href": "https://taskortoss.netlify.app/"
+          },
+          {
+            "label": "View the code",
+            "type": "code",
+            "href": "https://github.com/violacathrine/js-project-todo"
+          }
+        ]
+      },
+      {
+        "name": "Happy Thoughts",
+        "image": "/happythoughts.png",
+        "text": "This project focuses on working with APIs and React. It’s a simple, interactive app where users can share their happy thoughts with others. The main goal was to follow a Figma design and build a responsive web app using React and an external API. I used Postman to test API requests, which proved to be very helpful throughout the development process. This project was both fun and a great learning experience.",
+        "tags": ["HTML", "CSS", "React", "APIs", "Postman"],
+        "buttons": [
+          {
+            "label": "Live demo",
+            "type": "demo",
+            "href": "https://happythoughtsbyc.netlify.app/"
+          },
+          {
+            "label": "View the code",
+            "type": "code",
+            "href": "https://github.com/violacathrine/js-project-happy-thoughts"
+          }
+        ]
+      },
+      {
+        "name": "ScreamFlix",
+        "image": "/screamflix.png",
+        "text": "This project focuses on APIs, React, and React Router. The goal was to learn how to fetch and display data in a user-friendly way, and to build a single-page application with multiple routes using React Router. It was a fun and rewarding project that involved working with several modern tools and technologies.",
+        "tags": ["HTML", "CSS", "React", "APIs", "React Router"],
+        "buttons": [
+          {
+            "label": "Live demo",
+            "type": "demo",
+            "href": "https://screamflix.netlify.app/"
+          },
+          {
+            "label": "View the code",
+            "type": "code",
+            "href": "https://github.com/LindaSchonfeldt/js-project-movies"
+          }
+        ]
+      },
+      {
+        "name": "Web Accessibility Quiz",
+        "image": "/webaccessibility.png",
+        "text": "This project focuses on web accessibility. The goal was to learn how to develop inclusive digital experiences that work for everyone, regardless of their functional ability. We worked with semantic HTML, proper use of ARIA attributes, sufficient color contrast, keyboard navigation, and responsive design. ",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "buttons": [
+          {
+            "label": "Live demo",
+            "type": "demo",
+            "href": "https://accessibility-project.netlify.app/"
+          },
+          {
+            "label": "View the code",
+            "type": "code",
+            "href": "https://github.com/violacathrine/js-project-accessibility"
+          }
+        ]
+      },
+      {
+        "name": "Morbid Gene Official",
+        "image": "/mockup-morbidgene.png",
+        "text": "This was one of my very first projects, built with HTML, CSS, and JavaScript. It’s the official website for the band Morbid Gene. This project is a personal favorite, as it involved real client collaboration and showcasing unique, creative content.",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "buttons": [
+          {
+            "label": "Live demo",
+            "type": "demo",
+            "href": "https://morbidgeneofficial.com/"
+          },
+          {
+            "label": "View the code",
+            "type": "code",
+            "href": "https://github.com/violacathrine/morbid-gene-official"
+          }
+        ]
+      },
+      {
+        "name": "Weather app",
+        "image": "/weatherapp.png",
+        "text": "This group project focused on using the OpenWeather API and TypeScript. We collaborated using Git with multiple branches and learned how to handle merge conflicts when they occurred. It was a fun and motivating experience that strengthened both technical and teamwork skills.",
+        "tags": ["HTML", "CSS", "JavaScript", "TypeScript", "APIs"],
+        "buttons": [
+          {
+            "label": "Live demo",
+            "type": "demo",
+            "href": "https://earth2weather.netlify.app/"
+          },
+          {
+            "label": "View the code",
+            "type": "code",
+            "href": "https://github.com/casalm26/js-project-weather-app"
+          }
+        ]
+      },
+      {
+        "name": "Recipe Library",
+        "image": "/recipelibrary.png",
+        "text": "This project uses the Spoonacular API to dynamically display real recipes. It was a fun challenge to follow a finished Figma design and implement it with a responsive layout and real-time data fetching for an engaging user experience.",
+        "tags": ["HTML", "CSS", "JavaScript", "APIs"],
+        "buttons": [
+          {
+            "label": "Live demo",
+            "type": "demo",
+            "href": "https://cathirecipesite.netlify.app/"
+          },
+          {
+            "label": "View the code",
+            "type": "code",
+            "href": "https://github.com/violacathrine/js-project-recipe-library"
+          }
+        ]
+      }
+    ]
+  },
+
+  "myJourney": {
+    "heading": "My Journey",
+    "text": "I’ve been a [[creative]] soul for as long as I can remember. What truly drives me is that deep sense of curiosity and the joy I feel when I get to explore, build, and solve. When I’m fully immersed in a challenge  whether it's solving a tricky bug or designing an engaging user experience - I actually find a sense of calm and focus that I absolutely love. [[Tech gives me the perfect mix of creativity and logic.]]\nI thrive on digging into the details, being analytical and stubborn when needed, and seeing how every small piece contributes to something greater. Watching an idea grow from scratch into a functional, visual experience - where design, interactivity, and problem-solving meet - is pure magic to me.\nWith several years of experience in logistics, sales, and customer service, I’ve developed strong problem-solving skills and a deep understanding of how to work efficiently in fast-paced environments. [[This background has also given me a strong user-focused mindset - I always think about how things will feel and function for the end user.]] Now, I’m combining all those strengths in my journey into tech. Whether it’s writing code, creating accessible and responsive web interfaces, or simply learning something new."
+  },
+
+  "skills": {
+    "heading": "Skills",
+    "groups": [
+      {
+        "title": "Code",
+        "items": ["HTML", "CSS", "JavaScript", "React", "TypeScript"]
+      },
+      {
+        "title": "Toolbox",
+        "items": [
+          "VS Code",
+          "GitHub",
+          "Git",
+          "WCAG",
+          "API's",
+          "Netlify",
+          "Figma",
+          "Canva",
+          "Slack",
+          "Notion"
+        ]
+      },
+      {
+        "title": "Upcoming",
+        "items": ["Node.js", "Mongo DB"]
+      },
+      {
+        "title": "More",
+        "items": [
+          "Responsive designs",
+          "Content creating",
+          "Copywriting",
+          "Agile methodology",
+          "Logistics",
+          "Sales",
+          "Customer service"
+        ]
+      }
+    ]
+  },
+
+  "contact": {
+    "slogan": "Let's be creative together!",
+    "name": "Cathrine Olsson",
+    "email": "cathrineohlsson@live.se",
+    "image": "/profile-picture.jpg",
+    "socials": [
+      {
+        "platform": "LinkedIn",
+        "link": "https://www.linkedin.com/in/cathrine-olsson-306695147/"
+      },
+      {
+        "platform": "GitHub",
+        "link": "https://github.com/violacathrine"
+      }
+    ],
+    "footerText": "Developed by Cathi 2025"
+  }
+}
