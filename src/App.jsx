@@ -1,8 +1,25 @@
+import GlobalStyle from "./GlobalStyle"
+import { About } from "./sections/About"
+import TechSection from "./sections/TechSection"
+import ProjectSection from "./sections/ProjectsSection"
+import SkillsSection from "./sections/SkillsSection"
+import Blog from "./sections/BlogSection"
+import ContactSection from "./sections/ContactSection"
+
+
+
 export const App = () => {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+      <GlobalStyle />
+      <About />
+      <TechSection />
+      <ProjectSection />
+      <SkillsSection />
+      <Blog />
+      <ContactSection />
     </>
   )
 }
+
+

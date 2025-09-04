@@ -1,19 +1,90 @@
 {
   "projects": [
     {
-      "name": "Business site",
-      "image": "https://images.unsplash.com/photo-1557008075-7f2c5efa4cfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2497&q=80",
+      "name": "Runt Hörnet Web App",
+      "description": "Runt hörnet is a fullstack application for discovering, creating, and sharing local flea markets. An interactive map built with Leaflet lets users explore events, view details in custom popups, and filter results. Logged-in users can add their own flea markets with images, edit event details, and save favorites. The app is built with React Hooks and Zustand for state management, Tailwind CSS for styling, Lucide for icons, and a Node.js/Express backend with MongoDB for data storage and authentication. Focus areas include responsive design, smooth user experience, and robust error handling.",
+      "image": "assets/runthornet.webp",
+      "tags": [
+        "React",
+        "TailwindCSS",
+        "MongoDB",
+        "Node.js",
+        "Zustand"
+      ],
+      "netlify": "https://runthornet.netlify.app/",
+      "github": "https://github.com/MalLunBar/project-final"
+    },
+    {
+      "name": "Happy Thought Message App",
+      "description": "Happy Thoughts is a fullstack project with a custom-built REST API and a React frontend. Users can post new thoughts, see “time ago” timestamps (via date-fns), and like posts in real time. The app is built with React Hooks (useState, useEffect), Tailwind CSS for styling, Framer Motion for subtle animations, client-side validation and error handling, and an Express/Node.js backend with MongoDB for storing messages and likes.",
+      "image": "assets/message.webp",
+      "tags": [
+        "HTML5",
+        "TailwindCSS",
+        "JavaScript",
+        "React",
+        "APIs"
+      ],
+      "netlify": "https://myhappythought.netlify.app/",
+      "github": "https://github.com/MalLunBar/js-project-happy-thoughts"
+    },
+    {
+      "name": "Done-ly To-Do App",
+      "description": "Done-ly is a responsive and accessible to-do list application built with React, Zustand, and TypeScript, designed to offer a smooth and focused task management experience. Users can add, complete, and remove tasks, view live task counts, and filter their tasks by status (all, completed, or uncompleted). The app includes thoughtful UI features like dynamic empty states, scrollable task lists, and inputs that grow with the content. With a mobile-first layout, semantic HTML, and a strong emphasis on clean code and user experience, Done-ly showcases my ability to build modern, maintainable frontend applications using strongly typed logic and real-world functionality",
+      "image": "assets/note-background.webp",
+      "tags": [
+        "HTML5",
+        "TailwindCSS",
+        "TypeScript",
+        "React",
+        "Zustand"
+      ],
+      "netlify": "https://donebydonely.netlify.app/",
+      "github": "https://github.com/MalLunBar/js-project-todo"
+    },
+    {
+      "name": "Movie Explorer App",
+      "description": "Flicksplosion is a React SPA that uses React Router to switch between a TMDB-powered movie list and a detailed view. It manages fetching, loading spinners, and “not found” states with React Hooks (useState/useEffect), styles everything responsively with Tailwind CSS, overlays backdrops with a dark gradient, and navigates via <Link>, all while keeping your API key safely in an env var.",
+      "image": "assets/movie.webp",
+      "tags": [
+        "HTML5",
+        "TailwindCSS",
+        "JavaScript",
+        "React",
+        "APIs"
+      ],
+      "netlify": "https://flicksplosion.netlify.app/",
+      "github": "https://github.com/MalLunBar/js-project-movies"
+    },
+    {
+      "name": "This Portfolio",
+      "description": "This portfolio is built with React and TypeScript, using Styled Components for styling. It's structured into small, reusable components and focuses on clean code, accessibility, and a responsive design.",
+      "image": "assets/purple.webp",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React"
+      ],
+      "netlify": "https://malinlundgren.netlify.app/",
+      "github": "https://github.com/MalLunBar/js-project-portfolio"
+    },
+    {
+      "name": "Web Accessebility Quiz",
+      "description": "This project is a web accessibility quiz built with semantic HTML, CSS, and JavaScript. It focuses on creating an inclusive and user-friendly experience, with full keyboard navigation, screen reader support, ARIA roles, and WCAG-compliant color contrast.",
+      "image": "assets/bus.webp",
       "tags": [
         "HTML5",
         "CSS3",
         "JavaScript"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://accessebility.netlify.app/",
+      "github": "https://github.com/MalLunBar/js-project-accessibility"
     },
     {
       "name": "Weather app",
-      "image": "https://images.unsplash.com/photo-1520792532857-293bd046307a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2370&q=80",
+      "description": "This project is a responsive weather app built with TypeScript, fetching data from the OpenWeather API. It shows the current weather, temperature, sunrise and sunset times, plus a 4-day forecast, all styled to match a selected design mockup.",
+      "image": "assets/rain.webp",
       "tags": [
         "HTML5",
         "CSS3",
@@ -21,8 +92,33 @@
         "TypeScript",
         "APIs"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://ctrlrain.netlify.app/",
+      "github": "https://github.com/MalLunBar/js-project-weather-app"
+    },
+    {
+      "name": "Recipe Library",
+      "description": "This project is a dynamic recipe website built with JavaScript, fetching real-time data from the Spoonacular API. It displays recipes in a user-friendly way, handles API limits gracefully, and includes features like filtering, sorting, and local storage caching.",
+      "image": "assets/food.webp",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "APIs"
+      ],
+      "netlify": "https://grubhubby.netlify.app/",
+      "github": "https://github.com/MalLunBar/js-project-recipe-library"
+    },
+    {
+      "name": "Business Site",
+      "description": "This project is a responsive business website built with HTML and CSS, using both Flexbox and CSS Grid for layout. It features a navigation bar, a dynamic grid of content, and adapts smoothly across mobile, tablet, and desktop devices.",
+      "image": "assets/business1.webp",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "netlify": "https://softstitches.netlify.app/",
+      "github": "https://github.com/MalLunBar/js-project-business-site"
     }
   ]
 }

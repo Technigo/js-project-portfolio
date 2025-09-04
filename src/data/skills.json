@@ -1,0 +1,44 @@
+{
+  "skills": [
+    {
+      "name": "Code",
+      "skills": [
+        "HTML5",
+        "CSS3",
+        "JavaScript ES6",
+        "TypeScript",
+        "React",
+        "Zustand",
+        "TailwindCSS",
+        "Styled Components",
+        "Java",
+        "Python",
+        "Github"
+      ]
+    },
+    {
+      "name": "Toolbox",
+      "skills": [
+        "Figma",
+        "Slack",
+        "Git"
+      ]
+    },
+    {
+      "name": "Upcoming",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "MonGoose"
+      ]
+    },
+    {
+      "name": "More",
+      "skills": [
+        "Process Design",
+        "Agile methology"
+      ]
+    }
+  ]
+}
