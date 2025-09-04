@@ -1,6 +1,34 @@
 {
   "projects": [
     {
+      "name": "Runt Hörnet Web App",
+      "description": "Runt hörnet is a fullstack application for discovering, creating, and sharing local flea markets. An interactive map built with Leaflet lets users explore events, view details in custom popups, and filter results. Logged-in users can add their own flea markets with images, edit event details, and save favorites. The app is built with React Hooks and Zustand for state management, Tailwind CSS for styling, Lucide for icons, and a Node.js/Express backend with MongoDB for data storage and authentication. Focus areas include responsive design, smooth user experience, and robust error handling.",
+      "image": "assets/runthornet.webp",
+      "tags": [
+        "React",
+        "TailwindCSS",
+        "MongoDB",
+        "Node.js",
+        "Zustand"
+      ],
+      "netlify": "https://runthornet.netlify.app/",
+      "github": "https://github.com/MalLunBar/project-final"
+    },
+    {
+      "name": "Happy Thought Message App",
+      "description": "Happy Thoughts is a fullstack project with a custom-built REST API and a React frontend. Users can post new thoughts, see “time ago” timestamps (via date-fns), and like posts in real time. The app is built with React Hooks (useState, useEffect), Tailwind CSS for styling, Framer Motion for subtle animations, client-side validation and error handling, and an Express/Node.js backend with MongoDB for storing messages and likes.",
+      "image": "assets/message.webp",
+      "tags": [
+        "HTML5",
+        "TailwindCSS",
+        "JavaScript",
+        "React",
+        "APIs"
+      ],
+      "netlify": "https://myhappythought.netlify.app/",
+      "github": "https://github.com/MalLunBar/js-project-happy-thoughts"
+    },
+    {
       "name": "Done-ly To-Do App",
       "description": "Done-ly is a responsive and accessible to-do list application built with React, Zustand, and TypeScript, designed to offer a smooth and focused task management experience. Users can add, complete, and remove tasks, view live task counts, and filter their tasks by status (all, completed, or uncompleted). The app includes thoughtful UI features like dynamic empty states, scrollable task lists, and inputs that grow with the content. With a mobile-first layout, semantic HTML, and a strong emphasis on clean code and user experience, Done-ly showcases my ability to build modern, maintainable frontend applications using strongly typed logic and real-world functionality",
       "image": "assets/note-background.webp",
@@ -27,20 +55,6 @@
       ],
       "netlify": "https://flicksplosion.netlify.app/",
       "github": "https://github.com/MalLunBar/js-project-movies"
-    },
-    {
-      "name": "Happy Thought Message App ",
-      "description": "Happy Thoughts is a React app that fetches and displays recent public messages from an API. Users can post new thoughts, see “time ago” timestamps (via date-fns), and like posts in real time. It's built with React Hooks (useState, useEffect), Tailwind CSS for styling, Framer Motion for subtle animations, plus client-side validation and error handling.",
-      "image": "assets/message.webp",
-      "tags": [
-        "HTML5",
-        "TailwindCSS",
-        "JavaScript",
-        "React",
-        "APIs"
-      ],
-      "netlify": "https://myhappythought.netlify.app/",
-      "github": "https://github.com/Technigo/js-project-happy-thoughts"
     },
     {
       "name": "This Portfolio",
