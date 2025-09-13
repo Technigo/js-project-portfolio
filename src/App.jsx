@@ -1,8 +1,28 @@
+
+import { Profile } from "./sections/Profile"
+import { Tech } from "./sections/Tech"
+import { Proj } from "./sections/Proj"
+import { Footer } from "./sections/Footer"
+import { GlobalStyle } from "./components/GlobalStyle"
+import { SkipToMainContent } from "./sections/SkipToMain"
+import { Skills } from "./sections/Skills"
+import { MyWords } from "./sections/MyWords"
+
+
+
+
 export const App = () => {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+    
+    <GlobalStyle />
+      <SkipToMainContent />
+      <Profile />
+      <Tech />      
+      <Proj />
+      <Skills />
+      <MyWords />    
+      <Footer />
     </>
   )
 }
