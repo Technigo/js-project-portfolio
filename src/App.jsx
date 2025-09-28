@@ -1,8 +1,21 @@
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+
+import { GlobalStyle } from './GlobalStyle'
+import { ArticlePage } from './pages/ArticlePage'
+import { CaseStudyPage } from './pages/CaseStudyPage'
+import HomePage from './pages/HomePage'
+
 export const App = () => {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+      <GlobalStyle />
+      <BrowserRouter>
+        <Routes>
+          <Route path='/' element={<HomePage />} />
+          <Route path='/case-study/:id' element={<CaseStudyPage />} />
+          <Route path='/article/:id' element={<ArticlePage />} />
+        </Routes>
+      </BrowserRouter>
     </>
   )
 }
