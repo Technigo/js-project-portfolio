@@ -1,28 +1,325 @@
 {
   "projects": [
     {
+      "id": "1",
       "name": "Business site",
-      "image": "https://images.unsplash.com/photo-1557008075-7f2c5efa4cfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2497&q=80",
-      "tags": [
+      "image": "/assets/Business.png",
+      "altText": "Screenshot of the hero image on business site.",
+      "description": " Fully responsive business site for yoga and ayurveda with custom UI/UX. Built from scratch using semantic HTML and modular CSS.",
+      "languages": [
         "HTML5",
-        "CSS3",
+        "CSS",
         "JavaScript"
       ],
-      "netlify": "link",
-      "github": "link"
+      "features": [
+        "Semantic HTML",
+        "Flexbox layout",
+        "CSS Grid",
+        "Mobile-first responsive design"
+      ],
+      "netlify": "https://healthbyjasmin.netlify.app/",
+      "github": "https://github.com/JasminHed/healthbyjasmin-project-business-site",
+      "netlifyText": "Health by Jasmin",
+      "githubText": "Business Site Code"
     },
     {
-      "name": "Weather app",
-      "image": "https://images.unsplash.com/photo-1520792532857-293bd046307a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2370&q=80",
-      "tags": [
+      "id": "2",
+      "name": "Recipe App",
+      "image": "/assets/Recipe-optimized.webp",
+      "altText": "Screenshot of food  with recipes.",
+      "description": "Interactive recipe app with real-time search, category filtering, and nutritional data integration via external API. Built from a set design.",
+      "languages": [
         "HTML5",
-        "CSS3",
-        "JavaScript",
-        "TypeScript",
-        "APIs"
+        "CSS",
+        "JavaScript"
       ],
-      "netlify": "link",
-      "github": "link"
+      "features": [
+        "RESTful API integration",
+        "LocalStorage for saved state",
+        "Search and filter functionality",
+        "Responsive layout"
+      ],
+      "netlify": "https://jrecipelibrary.netlify.app/",
+      "github": "https://github.com/JasminHed/js-project-recipe",
+      "netlifyText": "Recipe App",
+      "githubText": "Recipe App Code"
+    },
+    {
+      "id": "3",
+      "name": "Weather App",
+      "image": "assets/Weather-optimized.webp",
+      "altText": "Weather app showing current weather in oslo, stockholm and gothenburg.",
+      "description": "TypeScript-based weather app fetching real-time data for European capitals. Built with dynamic sorting",
+      "languages": [
+        "HTML5",
+        "CSS",
+        "JavaScript",
+        "Typescript"
+      ],
+      "features": [
+        "OpenWeatherMap API",
+        "TypeScript for static typing",
+        "LocalStorage caching",
+        "Responsive design"
+      ],
+      "netlify": "https://nordicweatherapp.netlify.app/",
+      "github": "https://github.com/JasminHed/newjs-project-weather-app",
+      "netlifyText": "Weather App",
+      "githubText": "Weather App Code"
+    },
+    {
+      "id": "4",
+      "name": "Access Quiz",
+      "image": "/assets/Access-optimized.webp",
+      "altText": "A diverese group of friends with different dissabilities.",
+      "description": "Educational quiz focused on web accessibility. Emphasizes keyboard navigation, screen reader support, and WCAG compliance.",
+      "languages": [
+        "HTML5",
+        "CSS",
+        "JavaScript"
+      ],
+      "features": [
+        "Keyboard accessibility",
+        "Screen reader support",
+        "High-contrast toggle",
+        "Semantic HTML + ARIA",
+        "WCAG 2.1 compliance"
+      ],
+      "netlify": "https://accessquiz.netlify.app/",
+      "github": "https://github.com/JasminHed/project-accessibility",
+      "netlifyText": "Accessibility Quiz",
+      "githubText": "Quiz Code"
+    },
+    {
+      "id": "5",
+      "name": "Daily Health",
+      "image": "/assets/Daily.png",
+      "altText": "A computer, a yoga mat and a green plant on the floor.",
+      "description": "Wellness app offering daily yoga and mindfulness tips based on user's selected mood. Custom design and AI experimentation. Ongoing project.",
+      "languages": [
+        "HTML5",
+        "CSS",
+        "JavaScript"
+      ],
+      "features": [
+        "Conditional rendering",
+        "Accessible layout",
+        "Flexbox & Grid",
+        "Experimental generative AI",
+        "Custom UI"
+      ],
+      "netlify": "https://dailyhealthjh.netlify.app/",
+      "github": "https://github.com/JasminHed/dailyhealth",
+      "netlifyText": "Daily Health",
+      "githubText": "Daily Health Code"
+    },
+    {
+      "id": "6",
+      "name": "Happy Thoughts",
+      "image": "/assets/HappyThoughts.png",
+      "altText": "Posts of happy thought posts with like buttons",
+      "description": "Microblog app allowing users to post and like happy thoughts. Uses React and external API for message handling. Based on a set design.",
+      "languages": [
+        "HTML5",
+        "Styled components",
+        "React"
+      ],
+      "features": [
+        "REST API (GET/POST)",
+        "React hooks (useState, useEffect)",
+        "Responsive layout",
+        "Accessible design"
+      ],
+      "netlify": "https://happy-thoughtsapp.netlify.app/",
+      "github": "https://github.com/Technigo/js-project-happy-thoughts",
+      "netlifyText": "Happy Thoughts",
+      "githubText": "Thoughts App Code"
+    },
+    {
+      "id": "7",
+      "name": "Movie App",
+      "image": "/assets/Movieapp.png",
+      "altText": "Posts of popular film posters in a grid layout",
+      "description": "Movie browser built in React showing popular titles and detailed info via routing. Uses component-based architecture and styled-components.",
+      "languages": [
+        "HTML5",
+        "Styled components",
+        "React"
+      ],
+      "features": [
+        "React Router for navigation",
+        "useState + API integration",
+        "Styled-components",
+        "Flexbox & Grid layout"
+      ],
+      "netlify": "https://movie-projectapp.netlify.app/",
+      "github": "https://github.com/JasminHed/js-project-movies",
+      "netlifyText": "Movies Now",
+      "githubText": "Movie App Code"
+    },
+    {
+      "id": "8",
+      "name": "Todo App",
+      "image": "/assets/Todo.png",
+      "altText": "A box with a motivational quote in it.", 
+      "description": "Task management app with tagging and note-taking. Built for scalability with global state and modular structure.",
+      "languages": [
+        "HTML5",
+        "Styled components",
+        "React"
+      ],
+      "features": [
+        "Global state with useContext",
+        "Dynamic form handling",
+        "CSS Grid layout",
+        "Styled-components"
+      ],
+      "netlify": "https://todoapp-jh.netlify.app/",
+      "github": "https://github.com/JasminHed/js-project-todo",
+      "netlifyText": "Todo App",
+      "githubText": "Todo App Code"
+    },
+    {
+      "id": "9",
+      "name": "Jasmin´s Portfolio",
+      "image": "/assets/Portfolio.png",
+      "altText": "Purple footer showing contact details to website.",
+      "description": "Personal portfolio showcasing selected projects, skills, and contact form. Built from scratch with custom design and focus on performance, accessibility, and responsive design.",
+      "languages": [
+        "HTML5",
+        "CSS",
+        "JavaScript",
+        "React"
+      ],
+      "features": [
+        "Semantic HTML",
+        "Scroll & hover animations",
+        "Responsive Design (Flexbox & Grid)",
+        "WCAG-compliant structure",
+        "Performance optimization",
+        "Contact form"
+      ],
+      "netlify": "https://jasminh-portfolio.netlify.app/",
+      "github": "https://github.com/JasminHed/portfolio",
+      "netlifyText": "Jasmin´s Portfolio",
+      "githubText": "Portfolio Site Code"
+    },
+    {
+      "id": "10",
+      "name": "Unga Allergiker Freelance Project",
+      "image": "/assets/Ungaallergiker.png",
+      "altText": "At summercamp, boats on the lake.",
+      "description": "Accessibility-focused review and improvement of a WordPress website for Unga Allergiker. Evaluated SEO, performance and accessibility using Lighthouse, with the main goal of reaching green scores on WCAG compliance and enhancing site structure. Color contrasts and certain image choices could not be adjusted due to the organization's visual identity and decisions made by the board. We successfully achieved the green accessibility score in Lighthouse",
+      "languages": [
+        "CSS",
+        "Javascript",
+        "Wordpress"
+      ],
+      "features": [
+        "Lighthouse audit & optimization",
+        "WCAG 2.1 level AA review",
+        "Semantic HTML + ARIA roles",
+        "Manual accessibility testing"
+      ],
+      "netlify": "https://www.ungaallergiker.se/",
+      "github": "https://www.canva.com/design/DAGonhoRxps/UijQh1c_qDuwdQ-rNDMCyg/edit?utm_content=DAGonhoRxps&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton",
+      "netlifyText": " Unga Allergiker",
+      "githubText": "Canva Board"
+    },
+    {
+      "id": "11",
+      "name": "Happy Thoughts - Fullstack",
+      "image": "/assets/Fullstack.png",
+      "altText": " Posts showing happy thoughts.",
+      "description": "Fullstack React app with own Node.js/Express API and MongoDB. Includes user authentication, protected routes, and full CRUD.",
+      "languages": [
+        "HTML5",
+        "Styled components",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB + Mongoose database"
+      ],
+      "features": [
+        "JWT authentication",
+        "MongoDB + Mongoose",
+        "Protected frontend routes",
+        "React Router",
+        "RESTful API (CRUD: GET, POST, PATCH, DELETE)"
+      ],
+      "netlify": "https://apifrontback.netlify.app/",
+      "github": "https://github.com/JasminHed/js-project-api",
+      "netlifyText": "Fullstack Happy Thoughts",
+      "githubText": "Fullstack App Code"
+    },
+    {
+      "id": "12",
+      "name": "Intention Hub",
+      "image": "/assets/Final.png",
+      "altText": "A pink background with flowers.",
+      "description": "Fullstack React app with Node.js/Express API, MongoDB, AI. Includes user authentication, protected routes, and full CRUD.",
+      "languages": [
+        "Styled components",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB + Mongoose database"
+      ],
+      "features": [
+        "JWT authentication",
+        "MongoDB + Mongoose",
+        "Protected frontend routes",
+        "React Router",
+        "RESTful API (CRUD: GET, POST, PATCH, DELETE)"
+      ],
+      "netlify": "https://intentionhub.netlify.app/",
+      "github": "https://github.com/JasminHed/project-final",
+      "netlifyText": "Intention Hub",
+      "githubText": "Intention Hub Code"
+    },
+    {
+      "id": "13",
+      "name": "Kodcentrum Freelance Project",
+      "image": "/assets/Kodcentrum.png",
+      "altText": "A young girl smiling.",
+      "description": "Accessibility-focused review and improvement of a Squarespace website for Kodcentrum. Evaluated SEO and accessibility using Lighthouse tools, with the main goal of reaching green scores on WCAG compliance and enhancing site structure. Some color contrast issues identified by Lighthouse could not be improved due to brand guidelines and will be reviewed internally. This also goes for descriptive and unique link names. The accessibility improvements proved more challenging than anticipated within the Squarespace platform constraints. We successfully achieved the green accessibility score in Lighthouse",
+      "languages": [
+        "CSS",
+        "Squarespace",
+        "Javascript"
+      ],
+      "features": [
+        "Lighthouse audit & optimization",
+        "WCAG 2.1 level AA review",
+        "Semantic HTML + ARIA roles",
+        "SEO"
+      ],
+      "netlify": "https://kodcentrum.se/",
+      "github": "https://www.canva.com/design/DAGsAYNybxc/mTNOmu1KmAkmK4a6kmZgSQ/edit?utm_content=DAGsAYNybxc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton",
+      "netlifyText": "Kodcentrum",
+      "githubText": "Canva Presentation"
+    },
+    {
+      "id": "14",
+      "name": "Building with AI - Lovable",
+      "image": "/assets/AI.webp",
+      "altText": "A red heart.",
+      "description": "As a junior developer, I’m constantly hearing both the excitement and the warnings around AI. Instead of just listening, I wanted to test it out to be able to form an opinion and see what role AI might have in the future.",
+      "languages": [
+        "React",
+        "Tailwind",
+        "Typescript"
+      ],
+      "features": [
+        "AI generated",
+        "Prompting"
+      ],
+      "netlify": "https://bootcampbuddy.lovable.app/",
+      "github": "https://github.com/JasminHed/learn-and-quest",
+      "netlifyText": "BootcampBuddy",
+      "githubText": "Github"
     }
+  
+  
   ]
 }

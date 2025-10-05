@@ -1,0 +1,105 @@
+{
+  "journey": [
+    {
+      "id": "1",
+      "name": "Diving into Tech",
+      "image": "/assets/Tech-optimized.webp",
+      "altText": "A laptop with calender and coffee",
+      "description": "Why and how I found my way into Tech and what it has really meant.",
+      "readarticle": "https://medium.com/@jasminhedlund/diving-into-tech-a7260565ca6d",
+      "readarticleText": "Tech Story"
+    },
+    {
+      "id": "2",
+      "name": "Building DailyHealth",
+      "image": "/assets/Project.webp",
+      "altText": "A computer, a yoga mat and a plant on the floor.",
+      "description": "A small personal app for mindful routines with a sprinkle of AI.",
+      "readarticle": "https://medium.com/@jasminhedlund/my-first-real-project-idea-dailyhealth-72771545b8a9",
+      "readarticleText": "DailyHealth App"
+    },
+    {
+      "id": "3",
+      "name": "Can you love code?",
+      "image": "/assets/Balance-optimized.webp",
+      "altText": "A table with a cup of tea and a woman writing notes.",
+      "description": "Sometimes I wonder — does coding have to be your whole life to count as a passion?",
+      "readarticle": "https://medium.com/@jasminhedlund/can-you-love-code-and-still-love-other-things-yes-cb968a948938",
+      "readarticleText": "Code Love"
+    },
+    {
+      "id": "4",
+      "name": "Career Week just kicked off at Technigo",
+      "image": "/assets/Celebration-optimized.webp",
+      "altText": "Celebration scene with confetti and a ballon",
+      "description": "Two full weeks of React ahead.",
+      "readarticle": "https://medium.com/@jasminhedlund/career-week-just-kicked-off-at-technigo-and-with-that-weve-also-started-planning-and-building-752c430ecb82",
+      "readarticleText": "Technigo Career Week"
+    },
+    {
+      "id": "5",
+      "name": "Freelance project - Wordpress",
+      "image": "/assets/Freelance.webp",
+      "altText": "A desk with a laptop, pens, a cup of coffee and a calendar.",
+      "description": "Lessons from a real-world WordPress project — SEO, accessibility & performance.",
+      "readarticle": "https://medium.com/@jasminhedlund/first-freelance-project-605b49acb0d3",
+      "readarticleText": "Freelance Story"
+    },
+    {
+      "id": "6",
+      "name": "Accessibility - 4 fixes",
+      "image": "/assets/Accessibility.webp",
+      "altText": "A group working on accessibility with computers and coffee with snacks.",
+      "description": "Accessibility, start simple and effective.",
+      "readarticle": "https://medium.com/@jasminhedlund/accessibility-4-fixes-that-make-a-difference-a881743d99bc",
+      "readarticleText": "Access Tips"
+    },
+    {
+      "id": "7",
+      "name": "Bootcamp coming to an end",
+      "image": "/assets/Journey.webp",
+      "altText": "A black background with white text saying the journey is on.",
+      "description": "Reflections, tips and tricks.",
+      "readarticle": "https://medium.com/@jasminhedlund/six-months-a-thousand-commits-c264b73c4094",
+      "readarticleText": "Bootcamp Ending"
+    },
+    {
+      "id": "8",
+      "name": "Remote - what it takes to show up online",
+      "image": "/assets/Remote.webp",
+      "altText": "A desk with at laptop live on zoom with a cup of coffee",
+      "description": "Reflections and thoughts around working remotley.",
+      "readarticle": "https://medium.com/@jasminhedlund/remote-what-it-takes-to-show-up-online-bcf1170b6647",
+      "readarticleText": "Remote Tips"
+    },
+    {
+      "id": "9",
+      "name": "Tips and Tricks on accessibility for entrepreneurs",
+      "image": "/assets/Entrepren.webp",
+      "altText": "A laptop with a pink notebook that says goals.",
+      "description": "Tips and tricks on accessibility for entrepreneurs.",
+      "readarticle": "https://medium.com/@jasminhedlund/website-accessibility-a-simple-guide-for-entrepreneurs-8968a78af4e6",
+      "readarticleText": "Access Guide"
+    },
+    {
+      "id": "10",
+      "name": "Freelance project - Squarespace",
+      "image": "/assets/Squarespace.webp",
+      "altText": "A laptop with code on the screen and books on the side of the laptop.",
+      "description": "Accessibility and SEO on a Squarespace webpage.",
+      "readarticle": "https://medium.com/@jasminhedlund/freelance-project-squarespace-4a161d9b792e",
+      "readarticleText": "Freelance project"
+    },
+    {
+      "id": "11",
+      "name": "Building with AI - Lovable",
+      "image": "/assets/AI.webp",
+      "altText": "A red heart.",
+      "description": "Building with AI to understand how it works in practice, where AI can help and where it might fall short.",
+      "readarticle": "https://medium.com/@jasminhedlund/building-with-ai-lovable-733fda6b7918",
+      "readarticleText": "Freelance project"
+    }
+
+    
+  ]
+}
