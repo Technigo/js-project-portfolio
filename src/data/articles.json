@@ -1,0 +1,28 @@
+{
+  "articles": [
+    {
+      "title": "Designing for Accessibility: Small Wins that Matter",
+      "date": "2025-10-06",
+      "excerpt": "Practical, quick changes that improve access for keyboard and screen reader users.",
+      "url": "https://medium.com/@einebrantaren/designing-for-accessibility-small-wins-that-matter-b16a1f89d2b5",
+      "image": "/articles/first.jpg",
+      "imageAlt": "Scramble letters forming the word online. Photo: Markus Winkler"
+    },
+    {
+      "title": "Translating Figma intent into robust components",
+      "date": "2025-07-14",
+      "excerpt": "Spacing, rhythm, and hierarchy that survive real data.",
+      "url": "https://example.com/figma-intent",
+      "image": "/articles/second.jpg",
+      "imageAlt": "Figma canvas with component variants"
+    },
+    {
+      "title": "Cheap wins for React performance",
+      "date": "2025-07-14",
+      "excerpt": "Memoization, keys, and render tree decisions that matter.",
+      "url": "https://example.com/react-cheap-wins",
+      "image": "/articles/third.jpg",
+      "imageAlt": "Code editor view with highlighted React code"
+    }
+  ]
+}
