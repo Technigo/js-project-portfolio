@@ -1,8 +1,21 @@
-export const App = () => {
+import Contact from "./sections/Contact/Contact";
+import Hero from "./sections/Hero/Hero";
+import Skills from "./sections/Skills/Skills";
+import Projects from "./sections/Projects/Projects";
+import Tech from "./sections/Tech/Tech";
+import Journey from "./sections/Journey/Journey";
+
+function App() {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+      <Hero />
+      <Skills />
+      <Projects />
+      <Tech />
+      <Journey />
+      <Contact />
     </>
-  )
+  );
 }
+
+export default App;

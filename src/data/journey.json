@@ -1,0 +1,32 @@
+{
+  "posts": [
+    {
+      "date": "September 30th",
+      "title": "Finding Joy in the Learning Curve",
+      "image": "/balloons.png",
+      "text": "Every week, something that felt impossible suddenly makes sense — and that feeling is addictive.",
+      "link": "#"
+    },
+    {
+      "date": "October 22th",
+      "title": "The Power of Learning Together",
+      "image": "/balloons.png",
+      "text": "Learning together makes the process feel lighter, faster, and more meaningful.",
+      "link": "#"
+    },
+    {
+      "date": "November 5th",
+      "title": "Sitting With Uncertainty",
+      "image": "/balloons.png",
+      "text": "Growth often happens in the moments we slow down, rethink, and rebuild.",
+      "link": "#"
+    },
+    {
+      "date": "November 14th",
+      "title": "Seeing the Patterns Behind the Code",
+      "image": "/balloons.png",
+      "text": "Now I see challenges aren’t about writing more code — but recognizing patterns behind it.",
+      "link": "#"
+    }
+  ]
+}
