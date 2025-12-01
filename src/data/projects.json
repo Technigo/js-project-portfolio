@@ -1,28 +1,119 @@
 {
   "projects": [
     {
-      "name": "Business site",
-      "image": "https://images.unsplash.com/photo-1557008075-7f2c5efa4cfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2497&q=80",
-      "tags": [
-        "HTML5",
-        "CSS3",
-        "JavaScript"
-      ],
-      "netlify": "link",
-      "github": "link"
+      "name": "Energiforsk - Energieffektiv webb",
+      "date": "2025",
+      "description": "Frontend development consultant for Sweden's most energy-efficient website, achieving 75% lighter page loads than previous site. Built with Next.js and headless CMS using code splitting and minification. Implemented Storybook design system components as part of the team creating sustainable web architecture hosted on fossil-free servers.",
+      "image": "/projects/thumb_energiforsk.png",
+      "tags": ["HTML5", "CSS3", "Storybook", "Next.js", "Sustainability", "Performance"],
+      "link": "https://energiforsk.se/"
     },
     {
-      "name": "Weather app",
-      "image": "https://images.unsplash.com/photo-1520792532857-293bd046307a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2370&q=80",
-      "tags": [
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "TypeScript",
-        "APIs"
-      ],
-      "netlify": "link",
-      "github": "link"
+      "name": "Gavlegårdarna - Housing Platform",
+      "date": "2025",
+      "description": "Frontend development for Sweden's largest public housing company serving 30,000 residents. Built Vue.js frontend with WordPress backend, featuring apartment search with advanced filtering, booking systems, and accessible user portal. Implemented WCAG AA compliance and modern UX design.",
+      "image": "/projects/thumb_gavlegardarna.png",
+      "tags": ["HTML5", "CSS3", "Vue.js", "WordPress", "WCAG AA", "Real Estate", "User Portal"],
+      "link": "https://www.gavlegardarna.se/"
+    },
+    {
+      "name": "Edenred - Benefits Platform",
+      "date": "2025",
+      "description": "Frontend development for unified lunch and wellness benefits platform. Migrated from Episerver to WordPress, integrated Google APIs, and built responsive Vue.js components for seamless user experience across desktop and mobile.",
+      "image": "/projects/thumb_edenred.png",
+      "tags": ["HTML5", "CSS3", "Vue.js", "WordPress", "Google APIs", "Platform Migration", "Benefits"],
+      "link": "https://www.edenred.se/sveriges-basta-lunchrestaurang/"
+    },
+    {
+      "name": "Christmas JS Calendar Challenges",
+      "date": "2025",
+      "description": "A dynamic weather application for Swedish cities using SMHI API, featuring real-time forecasts, geolocation support, and theme switching based on conditions. Includes 7-day predictions, sunrise/sunset times, and animated weather effects.",
+      "tags": ["HTML5", "CSS3", "TypeScript", "SMHI API", "Geolocation API"],
+      "image": "/projects/thumb_xmas.png",
+      "codepen": "https://codepen.io/daniellauding/pen/gbPXLVR"
+    },
+    {
+      "name": "Responsive Real Estate Landing Page",
+      "date": "2024",
+      "description": "A modern, minimal landing page for a Stockholm apartment rental featuring responsive design, CSS Grid layouts, automated review carousels, and a validated inquiry form. Built with Apple-inspired aesthetics and mobile-first approach.",
+      "image": "/projects/thumb_business.png",
+      "tags": ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+      "netlify": "https://apt.daniellauding.se/",
+      "github": "https://github.com/daniellauding/technigo-js-project-business-site"
+    },
+    {
+      "name": "Accessible Quiz Application",
+      "date": "2024",
+      "description": "An interactive quiz application with full accessibility support, featuring keyboard navigation, ARIA labels, and WCAG compliance. Fetches quiz data from API with category filtering, instant feedback, and score tracking.",
+      "image": "/projects/thumb_accessibility.png",
+      "tags": ["TypeScript", "Tailwind CSS", "REST API", "HTML5", "CSS3", "LocalStorage API", "Geolocation API", "Accessibility (WCAG)", "PostGres"],
+      "netlify": "https://quizbonanza.netlify.app/",
+      "github": "https://github.com/daniellauding/js-project-accessibility"
+    },
+    {
+      "name": "Dynamic Recipe Discovery App",
+      "date": "2024",
+      "description": "A data-driven recipe application integrating Spoonacular API with advanced filtering, sorting, and search capabilities. Features include favorites system with localStorage persistence, smart caching, and a sliding filter sidebar.",
+      "image": "/projects/thumb_recipe.png",
+      "tags": ["JavaScript (ES6+)", "Spoonacular API", "LocalStorage API", "HTML5", "CSS3"],
+      "netlify": "https://recipe.daniellauding.se/",
+      "github": "https://github.com/daniellauding/js-project-recipe-library"
+    },
+    {
+      "name": "TypeScript Weather Forecast App",
+      "date": "2024",
+      "description": "A dynamic weather application for Swedish cities using SMHI API, featuring real-time forecasts, geolocation support, and theme switching based on conditions. Includes 7-day predictions, sunrise/sunset times, and animated weather effects.",
+      "image": "/projects/thumb_weather.png",
+      "tags": ["HTML5", "CSS3", "TypeScript", "SMHI API", "Geolocation API"],
+      "netlify": "https://js-project-weather-app.netlify.app/",
+      "github": "https://github.com/daniellauding/js-project-weather-app"
+    },
+    {
+      "name": "TinyChat",
+      "date": "2010",
+      "description": "WordPress blog development for TinyChat platform. Created custom WordPress theme and implemented blog functionality for the video chat service's content platform. Focused on clean design, SEO optimization, and content management features.",
+      "image": "/projects/thumb_tinychat.png",
+      "tags": ["HTML", "CSS", "WordPress", "Blog Development", "PHP", "CSS3", "Content Management"]
+    },
+    {
+      "name": "IKEA Stimulanspaketresan",
+      "date": "2009",
+      "description": "Frontend development for IKEA's Sweden tour campaign website. Built interactive experience following IKEA's 10-day caravan journey from Älmhult to Stockholm. Featured behind-the-scenes content, travel diary, and interactive elements. Pixel-perfect implementation from Photoshop designs with IE6/7/8 compatibility and cross-browser CSS optimization.",
+      "image": "/projects/thumb_ikea_01.png",
+      "tags": ["HTML", "CSS", "Wordpress", "Campaign Site"],
+      "link": "https://webbsverige.wordpress.com/2009/07/16/stimulanspaketresan-ikea/#comments"
+    },
+    {
+      "name": "IKEA.se/tv",
+      "date": "2009",
+      "description": "Frontend development for IKEA's user-generated content platform where customers shared interior design tips through videos and images. Built interactive features for video upload, rating system, and commenting functionality. Implemented responsive video player and social interaction features using JavaScript and CSS.",
+      "image": "/projects/thumb_ikea_02.png",
+      "tags": ["HTML", "CSS", "User-Generated Content", "Wordpress"],
+      "link": "https://webbsverige.wordpress.com/2008/08/14/ikeasetv-ikea/#comments"
+    },
+    {
+      "name": "100% Ren Hårdträning",
+      "date": "2009",
+      "description": "Frontend development for Stockholm County Council's anti-doping campaign website. Built interactive training platform featuring Musse Hasselvall demonstrating proper workout techniques. Developed engaging web experience to promote clean training over illegal performance enhancers. Collaborated with large creative team including Flash animations and web development.",
+      "image": "/projects/thumb_hundra.png",
+      "tags": ["HTML", "CSS", "Flash", "Campaign Site"],
+      "link": "https://webbsverige.wordpress.com/2009/04/01/100-stockholms-lans-landsting/#respond"
+    },
+    {
+      "name": "Svenska Ishockeyförbundet",
+      "date": "2009",
+      "description": "Frontend development for Swedish Ice Hockey Federation's complete website redesign (www.swehockey.se). Built modern, scalable frontend on EPiServer platform as part of Swedish Sports Federation's unified digital infrastructure. Delivered fresh design with improved usability and commercial functionality. Focused on long-term maintainability and cross-browser compatibility.",
+      "image": "/projects/thumb_swe_hockey.png",
+      "tags": ["EPiServer", "HTML", "CSS", "Sports Federation"],
+      "link": "https://web.archive.org/web/20100411030032/https://www.swehockey.se/"
+    },
+    {
+      "name": "mktwebb - 40 Newspaper Platform",
+      "date": "2007-2009",
+      "description": "Interface Developer for Sweden's largest shared technical platform serving 40+ local newspapers under mktmedia. Built scalable frontend architecture using Polopoly CMS with 3000+ lines of CSS and extensive IE6 compatibility. Led JavaScript development and mentored team members. Collaborated with backend programmers, UX researchers, and designers to deliver cost-effective digital publishing solution.",
+      "image": "/projects/thumb_ttela.png",
+      "tags": ["Polopoly CMS", "CSS", "HTML", "IE6 Compatibility", "Large Scale Platform"],
+      "link": "https://web.archive.org/web/20120113041817/http://ttela.se/"
     }
   ]
 }

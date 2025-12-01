@@ -1,0 +1,24 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "My Path Wasn't Linear, But It Makes Sense Now",
+      "excerpt": "A reflection on my unconventional journey from pixel-perfect IE6 implementations to modern React development, and how every detour added value to my skillset.",
+      "date": "2025-11-29",
+      "image": "/articles/thumb_01.png",
+      "readTime": "7 min read",
+      "link": "https://medium.com/@daniellauding/my-path-wasnt-linear-but-it-makes-sense-now-408dc1aeb47e",
+      "tags": ["Career", "Frontend", "Personal Growth"]
+    },
+    {
+      "id": "2",
+      "title": "From Lego Bricks to Digital Products: My Journey as a Builder",
+      "excerpt": "How my childhood passion for building with Lego blocks evolved into crafting digital experiences, and why the fundamental joy of creation remains the same.",
+      "date": "2025-11-16",
+      "image": "/articles/thumb_02.png",
+      "readTime": "6 min read",
+      "link": "https://medium.com/@daniellauding/from-lego-bricks-to-digital-products-my-journey-as-a-builder-51a07ac6624e",
+      "tags": ["Design", "Development", "Creativity"]
+    }
+  ]
+}

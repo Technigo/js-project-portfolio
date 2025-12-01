@@ -1,0 +1,79 @@
+{
+  "skills": [
+    {
+      "category": "Code",
+      "items": [
+        "React.js",
+        "React Native",
+        "Vue.js",
+        "Next.js",
+        "Redux",
+        "React Router",
+        "TypeScript",
+        "JavaScript ES6+",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Bootstrap",
+        "Styled Components",
+        "LESS/SASS",
+        "Expo",
+        "Storybook"
+      ]
+    },
+    {
+      "category": "UX & UI",
+      "items": [
+        "Product Design",
+        "UI/UX Design",
+        "Figma",
+        "Sketch",
+        "Adobe Creative Suite",
+        "Prototyping",
+        "Wireframing",
+        "Design Systems",
+        "Mobile & Web Design",
+        "User Testing",
+        "Heuristic Evaluation",
+        "Information Architecture",
+        "Accessibility (WCAG)",
+        "Design Sprints"
+      ]
+    },
+    {
+      "category": "Backend & Tools",
+      "items": [
+        "Node.js",
+        "Supabase",
+        "PostgreSQL",
+        "REST APIs",
+        "GraphQL",
+        "WordPress",
+        "Headless CMS",
+        "Git/GitHub",
+        "Docker",
+        "Vite",
+        "DNS Management",
+        "Hosting Services"
+      ]
+    },
+    {
+      "category": "Innovation",
+      "items": [
+        "AI-assisted Development",
+        "Cursor AI",
+        "Lovable",
+        "ChatGPT/GPT-4",
+        "Gamification",
+        "Growth Strategy",
+        "Startup Development",
+        "Business Strategy",
+        "Workshop Facilitation",
+        "Agile/Scrum",
+        "Cross-team Collaboration",
+        "Stakeholder Management",
+        "Leadership"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,283 @@
-body {
-  background: pink;
-  color: hotpink;
+@import url('https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
+@import 'animate.css';
+
+/* === LIGHT THEME (DEFAULT) === */
+:root {
+  /* === FONTS === */
+  --title-font-family: 'Montserrat', sans-serif;
+  --text-font-family: 'Hind', sans-serif;
+
+  /* === BRAND === */
+  --color-primary: #36816B;
+  --color-secondary: #D36755;
+  --color-tertiary: #F5F5F5;
+  --color-icon: #333333;
+  
+  /* === BASE COLORS === */
+  --bg-color: #ffffff;
+  --title-color: #36816B;
+  --text-color: #1F2937;
+  --text-muted: #6B7280;
+  --border-color: #E5E7EB;
+  --card-bg: #ffffff;
+  --card-shadow: rgba(0, 0, 0, 0.1);
+
+  --chip-bg-default: #f8f9fa;
+  --chip-bg-active: #E4D476;
+  --chip-bg-hover: var(--chip-bg-active);
+  
+  --tag-bg-color: var(--text-color);
+  --tag-border-color: var(--border-color);
+  --tag-text-color: #fff;
+
+  --bg-marquee: var(--color-secondary);
+
+  /* === SECTION: HERO === */
+  --section-hero-bg-color: var(--bg-color);
+  --section-hero-title-color: var(--title-color);
+  --section-hero-text-color: var(--text-color);
+
+  /* === SECTION: TECH === */
+  --section-tech-bg-color: #E6DAC0;
+  --section-tech-title-color: var(--title-color);
+  --section-tech-text-color: var(--text-color);
+
+  /* === SECTION: PROJECTS === */
+  --section-projects-bg-color: #ffffff;
+  --section-projects-title-color: var(--title-color);
+  --section-projects-text-color: var(--text-color);
+
+  /* === SECTION: ARTICLES === */
+  --section-articles-bg-color: #BFD9D1;
+  --section-articles-title-color: #0D5C3F;
+  --section-articles-text-color: var(--text-color);
+
+  /* === SECTION: SKILLS === */
+  --section-skills-bg-color: #6B5632;
+  --section-skills-title-color: #ffffff;
+  --section-skills-text-color: #ffffff;
+
+  /* === SECTION: FOOTER === */
+  --section-footer-bg-color: #ffffff;
+  --section-footer-title-color: var(--title-color);
+  --section-footer-text-color: var(--text-color);
+
+  /* === SECTION: CV === */
+  --section-cv-bg-color: #F5F5F7;
+  --section-cv-title-color: var(--title-color);
+  --section-cv-text-color: var(--text-color);
+
+  /* === TITLE SIZES === */
+  --title-xs: 20px;
+  --title-sm: 24px;
+  --title-md: 32px;
+  --title-lg: 40px;
+  --title-xl: 80px;
+  --title-xxl: 64px;
+  --title-huge: 80px;
+
+  /* === TEXT SIZES === */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-xxl: 24px;
+  --text-huge: 32px;
+
+  /* === FONT WEIGHTS === */
+  --weight-light: 200;
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* === SPACING === */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+  --spacing-huge: 128px;
+
+  /* === BORDER RADIUS === */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-round: 50%;
 }
+
+/* === DARK THEME === */
+[data-theme="dark"] {
+  /* === BRAND === */
+  --color-primary: #36816b;
+  --color-secondary: #D36755;
+  --color-tertiary: #F5F5F5;
+  --color-icon: #9CA3AF;
+  
+  /* === BASE COLORS === */
+  --bg-color: #0F1714;
+  --title-color: #36816b;
+  --text-color: #E5E7EB;
+  --text-muted: #9CA3AF;
+  --border-color: #374151;
+  --card-bg: transparent;
+  --card-shadow: rgba(0, 0, 0, 0.3);
+
+  --chip-bg-default: rgba(255, 255, 255, 0.05);
+  --chip-bg-active: rgba(255, 255, 255, 0.3);
+  --chip-bg-hover: var(--chip-bg-active);
+
+  --tag-bg-color: rgba(255, 255, 255, 0.05);
+  --tag-border-color: rgba(255, 255, 255, 0.05);
+  --tag-text-color: #fff;
+
+  --bg-marquee: var(--color-primary);
+
+  /* === SECTION: HERO === */
+  --section-hero-bg-color: var(--bg-color);
+  --section-hero-title-color: var(--title-color);
+  --section-hero-text-color: var(--text-color);
+
+  /* === SECTION: TECH === */
+  --section-tech-bg-color: var(--bg-color);
+  --section-tech-title-color: var(--title-color);
+  --section-tech-text-color: var(--text-color);
+
+  /* === SECTION: PROJECTS === */
+  --section-projects-bg-color: var(--bg-color);
+  --section-projects-title-color: var(--title-color);
+  --section-projects-text-color: var(--text-color);
+
+  /* === SECTION: ARTICLES === */
+  --section-articles-bg-color: var(--bg-color);
+  --section-articles-title-color: var(--title-color);
+  --section-articles-text-color: var(--text-color);
+
+  /* === SECTION: SKILLS === */
+  --section-skills-bg-color: var(--bg-color);
+  --section-skills-title-color: var(--title-color);
+  --section-skills-text-color: var(--text-color);
+
+  /* === SECTION: FOOTER === */
+  --section-footer-bg-color: var(--bg-color);
+  --section-footer-title-color: var(--title-color);
+  --section-footer-text-color: var(--text-color);
+
+  /* === SECTION: CV === */
+  --section-cv-bg-color: var(--bg-color);
+  --section-cv-title-color: var(--title-color);
+  --section-cv-text-color: var(--text-color);
+}
+
+/* === TABLET BREAKPOINT (768px - 1023px) === */
+@media (max-width: 1023px) {
+  :root {
+    /* Title sizes for tablet */
+    --title-xs: 18px;
+    --title-sm: 20px;
+    --title-md: 24px;
+    --title-lg: 32px;
+    --title-xl: 56px;
+    --title-xxl: 64px;
+    --title-huge: 80px;
+
+    /* Text sizes for tablet */
+    --text-xs: 12px;
+    --text-sm: 14px;
+    --text-md: 16px;
+    --text-lg: 18px;
+    --text-xl: 18px;
+    --text-xxl: 20px;
+    --text-huge: 28px;
+  }
+}
+
+/* === MOBILE BREAKPOINT (<768px) === */
+@media (max-width: 767px) {
+  :root {
+    /* Title sizes for mobile */
+    --title-xs: 16px;
+    --title-sm: 16px;
+    --title-md: 18px;
+    --title-lg: 20px;
+    --title-xl: 24px;
+    --title-xxl: 28px;
+    --title-huge: 32px;
+
+    /* Text sizes for mobile */
+    --text-xs: 11px;
+    --text-sm: 13px;
+    --text-md: 14px;
+    --text-lg: 16px;
+    --text-xl: 17px;
+    --text-xxl: 18px;
+    --text-huge: 24px;
+  }
+}
+
+::selection {
+  background: rgba(19, 144, 105, 0.15);
+  color: var(--title-color);
+}
+
+/* === GLOBAL STYLES === */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--text-font-family);
+}
+
+/* === BOX SIZING === */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+  list-style-type: none;
+}
+
+/* Screen reader only - hides visually but keeps for screen readers */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.primary {
+  color: var(--color-primary);
+}
+
+.secondary {
+  color: var(--color-secondary);
+}
+
+.tertiary {
+  color: var(--color-tertiary);
+}
+
+.icon, .icon span {
+  color: var(--color-icon);
+}
+
+a:hover.icon, a:hover.icon span {
+  color: var(--title-color);
+}
+
