@@ -1,0 +1,20 @@
+{
+  "articles": [
+    {
+      "name": "Title",
+      "image": "",
+      "date": "month year",
+      "alt": "Picture of...",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "link": ""
+    },
+    {
+      "name": "Title",
+      "image": "",
+      "date": "month year",
+      "alt": "Picture of...",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "link": ""
+    }
+  ]
+}

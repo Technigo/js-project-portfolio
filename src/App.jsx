@@ -1,8 +1,33 @@
+import { ThemeProvider } from "styled-components"
+import { theme, GlobalStyle } from "./styles/styles"
+import { 
+  HeroSection, 
+  TechSection, 
+  ProjectSection, 
+  ArticleSection, 
+  SkillsSection, 
+  ContactSection 
+} from "./components/sections/sections.js"
+
 export const App = () => {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+    <ThemeProvider theme={theme}>
+      <GlobalStyle/>
+      <header>
+        <HeroSection variant="hero"/> 
+      </header>
+      <main> 
+        <TechSection variant="tech"/>
+        <ProjectSection variant="projects"/>
+        <ArticleSection  variant="articles"/>
+        <SkillsSection variant="skills"/>
+      </main>
+      <footer>
+        <ContactSection variant="contact"/>
+      </footer>
+    </ThemeProvider>
     </>
+
   )
 }
