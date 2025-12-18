@@ -15,21 +15,6 @@
       "github": "https://github.com/gabriellaberko/js-project-weather-app"
     },
     {
-      "title": "Accessible Quiz Game",
-      "image": "/quiz-game.png",
-      "description": "A quiz game built with TypeScript and Open Trivia Database’s REST API, styled with Tailwind CSS. Accessibility was a key focus and the app scored highly on Wave and Lighthouse tests, and supports full keyboard navigation. ",
-      "tags": [
-        "JavaScript",
-        "TypeScript",
-        "REST API",
-        "CSS",
-        "HTML",
-        "Tailwind"
-      ],
-      "netlify": "https://quizbonanza.netlify.app/",
-      "github": "https://github.com/gabriellaberko/js-project-accessibility"
-    },
-    {
       "title": "Happy Thoughts",
       "image": "/happy-thoughts.png",
       "description": "A small app where users can share and like each others' messages. Built with React, styled-components, and a REST API. Features real-time UI updates, dynamic timestamps, and automatic re-fetching to stay in sync with the backend.",
@@ -43,6 +28,37 @@
       ],
       "netlify": "https://happysharing.netlify.app/",
       "github": "https://github.com/gabriellaberko/js-project-happy-thoughts/"
+    },    
+    {
+      "title": "Movie Discovery App",
+      "image": "/movies.png",
+      "description": "A movie discovery app built with React that lets users browse popular movies, filter by genre, and navigate between views using dynamic routes. Styled with styled-components and powered by a public movie API.",
+      "tags": [
+        "JavaScript",
+        "React",
+        "React Router",
+        "Styled Components",
+        "REST API",
+        "CSS",
+        "HTML"
+      ],
+      "netlify": "https://the-movie-lab.netlify.app/",
+      "github": "https://github.com/gabriellaberko/js-project-movies"
+    },
+        {
+      "title": "Accessible Quiz Game",
+      "image": "/quiz-game.png",
+      "description": "A quiz game built with TypeScript and Open Trivia Database’s REST API, styled with Tailwind CSS. Accessibility was a key focus and the app scored highly on Wave and Lighthouse tests, and supports full keyboard navigation.",
+      "tags": [
+        "JavaScript",
+        "TypeScript",
+        "REST API",
+        "CSS",
+        "HTML",
+        "Tailwind"
+      ],
+      "netlify": "https://quizbonanza.netlify.app/",
+      "github": "https://github.com/gabriellaberko/js-project-accessibility"
     },
     {
       "title": "Recipe Library",
