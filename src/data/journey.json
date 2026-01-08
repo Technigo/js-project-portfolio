@@ -1,0 +1,25 @@
+{
+    "journey": [
+        {
+            "image":"img1",
+            "date": "September 10th",
+            "title": "My Boot camp Beginning",
+            "text": "Starting Technigo’s bootcamp was my first real step into coding. Even as a complete beginner, I learned to stay curious and face challenges. Those early errors and small wins taught me persistence and built my confidence.",
+            "link": "link"
+        },
+        {
+            "image": "img2",
+            "date": "September 25th",
+            "title": "Learning by Building a Recipe App",
+            "text": "Building my recipe app taught me more than any tutorial. Debugging issues like data not saving helped me understand structure and logic. Creating something real showed me that learning happens through practice.",
+            "link": "link"
+        },
+        {
+            "image": "img3",
+            "date": "November 11th",
+            "title": "Growing Through the Process",
+            "text": "My coding journey taught me that progress comes in many sizes. Some days are big wins, others small steps—but both matter. Each challenge in the bootcamp has helped me grow into a developing developer.",
+            "link": "link"
+        }
+    ]
+}
