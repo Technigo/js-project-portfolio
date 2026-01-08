@@ -30,8 +30,7 @@ export const Header = () => {
         Creative Frontend Developer
       </SubTitle>
       <Text>
-        Creative front-end developer with a passion for design, code, and human-centered
-        digital experiences.
+        Crafting websites and connections from the ground up.
       </Text>
     </WrapperHeader>
   );
