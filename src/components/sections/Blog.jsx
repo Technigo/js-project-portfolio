@@ -30,7 +30,7 @@ export const Blog = () => {
 
   return (
     <BlogSection>
-      <SectionTitle>My Words</SectionTitle>
+      <SectionTitle>Blog</SectionTitle>
 
       {blogData.slice(0, visibleCount).map((post, i) => (
         <BlogPost key={i} blog={post} />

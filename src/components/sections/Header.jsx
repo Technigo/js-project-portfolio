@@ -9,23 +9,23 @@ const WrapperHeader = styled.header`
   color: ${({ theme }) => theme.surface.light.text};
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
-  margin-top: 40px;
+  align-items: left;
+  text-align: left;
   padding: ${({ theme }) => theme.spacing.sectionY} 16px;
 `;
-const HeaderImage = styled.img`
-  width: 70%;
-  height: auto;
-  margin: 20px 0;
+
+const Title = styled.h1`
+font-size: 80px;
+margin-top: 100px;
+margin-bottom: 10px;
 `;
 
 export const Header = () => {
   return (
     <WrapperHeader>
-      <Text>Hi there I am</Text>
-      <SectionTitle>Frida Engman</SectionTitle>
-      <HeaderImage src={headerImg} alt="Portrait of Frida Engman" />
+      {/* <Text>Hi there I am</Text> */}
+      <Title>Frida Engman</Title>
+      {/* <HeaderImage src={headerImg} alt="Portrait of Frida Engman" /> */}
       <SubTitle>
         Creative Frontend Developer
       </SubTitle>

@@ -15,6 +15,7 @@ export const SubTitle = styled.h2`
   font-weight: ${({ theme }) => theme.typography.h2.fontWeight};
   color: ${({ theme, dark }) =>
     dark ? theme.surface.dark.text : theme.surface.light.text};
+  margin-bottom: 0px;
 `;
 
 export const Text = styled.p`

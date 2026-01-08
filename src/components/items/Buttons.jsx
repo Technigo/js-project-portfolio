@@ -2,8 +2,8 @@ import styled from "styled-components";
 
 
 const ButtonBase = styled.div`
-  background: black;
-  color: white;
+  background: #300000ff;
+  color: #f7eeeb;
   display: flex;
   align-items: center;
   width: 60%;
@@ -24,6 +24,7 @@ const ButtonBase = styled.div`
 
   &:hover {
      transform: scale(1.1);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
   }
 `;
 
@@ -34,15 +35,17 @@ export const LinkButton = styled(ButtonBase).attrs({ as: "a" })`
 
 // for read article 
 export const ActionButton = styled(ButtonBase).attrs({ as: "button" })`
+margin-top: 10px;
+border:none;
 `;
 
 
 
 //show more/less buttons:
 export const ToggleButton = styled(ButtonBase).attrs({ as: "button" })`
- background-color: ${({ $active }) => ($active ? "black" : "white")};
- color: ${({ $active }) => ($active ? "white" : "black")};
- border: 1px solid black; 
+ background-color: ${({ $active }) => ($active ? "#300000ff" : "#f8f8f7ff")};
+ color: ${({ $active }) => ($active ? "#f8f8f7ff" : "#300000ff")};
+ border: 1px solid #300000ff; 
  border-radius: 12px; 
  padding: 4px 12px; 
  font-size: 16px; 

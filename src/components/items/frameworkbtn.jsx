@@ -8,8 +8,9 @@ const FrameworkContainer = styled.div`
   gap: 0.5rem;
   margin-bottom: 0.5rem;
 `;
+
 const FrameworkBox = styled.div`
-  border: 1px solid black;
+  border: 1px solid #dcb4ed;
   border-radius: 4px;
   padding: 2px 6px;
   font-size: 14px;

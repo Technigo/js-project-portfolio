@@ -7,11 +7,18 @@ import { LinkButton } from "../items/Buttons";
 import { DemoIcon, GithubIcon } from "../../img/icons";
 
 // for styling component items
+
+const CardWrapper = styled.div`
+position: relative;
+z-index: 10;
+`;
 const Card = styled.div`
+position: relative;
+  z-index: 10;
   display: grid;
   grid-template-columns: 1fr;
   gap: 40px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
   border-radius: 12px;
   padding: 1rem;
   text-align: left;
@@ -50,7 +57,9 @@ const ProjectImage = styled.img`
 `;
 
 //project content
-const ProjectInfo = styled.div``;
+const ProjectInfo = styled.div`
+ position: relative; 
+  z-index: 10;`;
 
 //button icon 
 const ButtonIcon = styled.div`
@@ -66,20 +75,22 @@ const ButtonIcon = styled.div`
 
 
 export const ProjectCard = ({ project }) => (
-  <Card>
-    <ProjectImage src={project.image} alt={`picture of project ${name}`} />
-    <ProjectInfo>
-      <FrameWork frameworks={project.framework} />
-      <SubTitle>{project.name}</SubTitle>
-      <Text>{project.description}</Text>
-      <div>
-        <LinkButton href={project.demoLink}>
-          <ButtonIcon><DemoIcon aria-hidden="true" /></ButtonIcon> Live Demo
-        </LinkButton>
-        <LinkButton href={project.githubLink}>
-          <ButtonIcon><GithubIcon aria-hidden="true" /></ButtonIcon> Github
-        </LinkButton>
-      </div>
-    </ProjectInfo>
-  </Card>
+  <CardWrapper>
+    <Card>
+      <ProjectImage src={project.image} alt={`picture of project ${name}`} />
+      <ProjectInfo>
+        <FrameWork frameworks={project.framework} />
+        <SubTitle>{project.name}</SubTitle>
+        <Text>{project.description}</Text>
+        <div>
+          <LinkButton href={project.demoLink}>
+            <ButtonIcon><DemoIcon aria-hidden="true" /></ButtonIcon> Live Demo
+          </LinkButton>
+          <LinkButton href={project.githubLink}>
+            <ButtonIcon><GithubIcon aria-hidden="true" /></ButtonIcon> Github
+          </LinkButton>
+        </div>
+      </ProjectInfo>
+    </Card>
+  </CardWrapper>
 );

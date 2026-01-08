@@ -1,12 +1,12 @@
 export const theme = {
   surface: {
     light: {
-      background: "#FFFFFF",
-      text: "#000000",
+      background: "#f8f8f7ff",
+      text: "#300000ff",
     },
     dark: {
-      background: "#000000",
-      text: "#FFFFFF",
+      background: "#2a0000ff",
+      text: "#f8f8f7ff",
     },
   },
   spacing: {

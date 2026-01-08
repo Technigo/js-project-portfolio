@@ -13,7 +13,7 @@ const WrapperBlog = styled.article`
   gap: 1rem;
   grid-template-columns: 1fr;
   border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
   padding: 1rem;
   text-align: left;
 
