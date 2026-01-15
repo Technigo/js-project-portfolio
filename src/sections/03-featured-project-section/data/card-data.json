@@ -1,0 +1,76 @@
+{
+  "cardData": [
+    {
+      "id": 1,
+      "title": "Open Source Cloud",
+      "description": "A cloud platform built as part of the development team at Eyevinn Technology. Working on both frontend and backend, I contribute to building a comprehensive SaaS solution for managing cloud resources. The app is built in typescript with Next.js and node.js. and mongodb for the database.",
+      "languageTag": ["TypeScript", "React", "Next.js", "Node.js", "CSS3"],
+      "img": "./OSC.png",
+      "livePageLink": "https://app.osaas.io/dashboard"
+    },
+    {
+      "id": 2,
+      "title": "Classync Platform",
+      "description": "A video review platform built from scratch to help teachers and students collaborate better through video content with interactive feedback and commenting. Features time-coded comments, organized class/project management, nested comment threads, and responsive design for all devices.",
+      "languageTag": ["TypeScript", "React", "Node.js", "MongoDB", "Swagger"],
+      "img": "./classync.webp",
+      "livePageLink": "https://class-review.netlify.app/",
+      "gitHubLink": "https://github.com/simfrisk/project-final-simon"
+    },
+    {
+      "id": 3,
+      "title": "Movie App",
+      "description": "I built a movie browsing site using React that fetches data from an external API. Users can explore popular movies, view details, and navigate to actor pages to see their filmography. The app uses React Router with dynamic routes and Styled Components for styling.",
+      "languageTag": ["JavaScript", "React", "CSS3", "HTML5"],
+      "img": "./movie1.webp",
+      "livePageLink": "https://cinevaultmovie.netlify.app/",
+      "gitHubLink": "https://github.com/solen80a/js-project-movies/tree/main"
+    },
+    {
+      "id": 4,
+      "title": "Messaging app",
+      "description": "A simple messaging app built with React and styled-components. Users can post and read uplifting messages, stored and retrieved via an API. Clean design and responsive UI.",
+      "languageTag": ["JavaScript", "React", "CSS3", "HTML5"],
+      "img": "./happy3.webp",
+      "livePageLink": "https://happy-thoughts-happy-mind.netlify.app/",
+      "gitHubLink": "https://github.com/solen80a/js-project-happy-thoughts"
+    },
+    {
+      "id": 5,
+      "title": "Accessibility focused Quiz",
+      "description": "An interactive, accessibility-first quiz application built with JavaScript. Designed to deliver a seamless and inclusive user experience, it demonstrates a strong focus on clean design, responsive functionality, and user-centric development.",
+      "languageTag": ["JavaScript", "Typescript", "CSS3", "HTML5"],
+      "img": "./project1.webp",
+      "livePageLink": "https://accessibility-simon-sofie.netlify.app",
+      "gitHubLink": "https://github.com/simfrisk/accessibility-sofie-simon"
+    },
+    {
+      "id": 6,
+      "title": "Weather App with API",
+      "description": "A dynamic weather application powered by a real-time API, delivering up-to-date current conditions and a weekly forecast. Users can easily search and switch between cities, with a sleek interface designed for both speed and clarity. Built to be responsive, intuitive, and reliable.",
+      "languageTag": ["JavaScript", "Typescript", "CSS3", "HTML5"],
+      "img": "./weather-app.webp",
+      "livePageLink": "https://weather-fire.netlify.app",
+      "gitHubLink": "https://github.com/simfrisk/weather-app-fire1"
+    },
+    {
+      "id": 7,
+      "title": "Recepie finder with API",
+      "description": "A dynamic recipe application powered by an API, offering users the ability to filter and sort recipes by cuisine, preparation time, and price. With a user-friendly interface and personalized search options, it makes discovering and planning meals both easy and enjoyable.",
+      "languageTag": ["JavaScript", "CSS3", "HTML5"],
+      "img": "./recipe-app.webp",
+      "livePageLink": "https://simons-recipe.netlify.app",
+      "gitHubLink": "https://github.com/simfrisk/simons-recipe-library"
+    },
+    {
+      "id": 8,
+      "title": "Boulder Zone",
+      "description": "My first project using HTML, CSS, and some JavaScript. I used Flexbox and Grid for layout, added a hero image, and focused on clean, semantic code. It was a great intro to building responsive, visually engaging websites.",
+      "languageTag": ["JavaScript", "CSS3", "HTML5"],
+      "img": "./boulder-app.webp",
+      "livePageLink": "https://boulderzone.netlify.app/",
+      "gitHubLink": "https://github.com/simfrisk/Simons-business",
+      "displayCard": "none"
+    }
+  ]
+}

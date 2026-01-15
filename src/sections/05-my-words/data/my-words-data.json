@@ -1,0 +1,21 @@
+{
+  "words": [
+    {
+      "id": 1,
+      "title": "From Freelance Filmmaker to Web Developer",
+      "text": "Hi everyone, I’ve been holding something in for a while now, and I feel like it’s time to share it with you all. I wanted to share the journey I’ve started to embark on and the reasons behind it. So here it goes!",
+      "img": "/simon2.webp",
+      "date": "Mars 16th",
+      "link": "https://www.linkedin.com/posts/simon-frisk-59aba7bb_from-freelance-filmmaker-to-web-developer-activity-7315445531164524544-zBfF?utm_source=share&utm_medium=member_desktop&rcm=ACoAABmgkIYBTI08CvjbYJkxuh0uWx-_6CdgDTU"
+    },
+    {
+      "id": 2,
+      "title": "No more cards",
+      "text": "Hey everyone, I just wanted to give you all a quick update and be transparent about where things stand right now. At the moment, I don’t have any new articles to share, but I truly appreciate your support and interest. More to come soon!",
+      "img": "/simon1.webp",
+      "date": "Mars 4th",
+      "displayCard": "none",
+      "link": "https://www.linkedin.com/posts/simon-frisk-59aba7bb_from-freelance-filmmaker-to-web-developer-activity-7315445531164524544-zBfF?utm_source=share&utm_medium=member_desktop&rcm=ACoAABmgkIYBTI08CvjbYJkxuh0uWx-_6CdgDTU"
+    }
+  ]
+}

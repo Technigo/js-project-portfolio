@@ -1,0 +1,29 @@
+{
+  "SkillsData": {
+    "Frontend": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "TypeScript",
+      "ES6",
+      "React",
+      "Next.js",
+      "Vite",
+      "Styled Components",
+      "Tailwind CSS"
+    ],
+    "Backend": ["Node.js", "MongoDB", "Express.js"],
+    "Tools & Platforms": [
+      "GitHub",
+      "Postman",
+      "Swagger",
+      "Figma",
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Slack",
+      "Notion"
+    ],
+    "Upcoming": ["Go"],
+    "Other Skills": ["Accessibility Best Practices", "Freelance Experience", "Background in design"]
+  }
+}

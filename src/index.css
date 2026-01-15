@@ -1,4 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
-  background: pink;
-  color: hotpink;
+  background: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
 }
