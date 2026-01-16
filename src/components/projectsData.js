@@ -3,9 +3,19 @@ import projectimg2 from "../img/project-img2.png"
 import projectimg3 from "../img/project-img3.png"
 import projectimg4 from "../img/project-img4.png"
 import projectimg5 from "../img/project-img5.png"
+import projectimg6 from "../img/project-img6.png"
 import placeHolderImg from "../img/placeholderimg.png";
 
 export const projectsData = [
+{
+    name: "Todo app",
+    framework: ["React", "Zustand"],
+    description: "HMovies App is a React web application that lets users browse movies, view details and ratings by clicking on posters, and navigate between pages using React Router. Built collaboratively with a classmate using branches, this project taught me how to structure a React app, manage routes, fetch and display external data, and work together in Git to coordinate features and solve challenges.",
+    demoLink: "https://todo-project-frida.netlify.app/",
+    githubLink: "https://github.com/fridascript/js-project-todo",
+    image: projectimg6,
+  },
+
   {
     name: "Movie  app",
     framework: ["HTML", "React", "React-router", "Java Script", "API"],
