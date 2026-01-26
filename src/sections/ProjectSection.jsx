@@ -5,6 +5,11 @@ import projectsData from "../data/projects.json";
 
 const ProjectSection = () => {
   const { projects } = projectsData;
+  // Move the last three projects (by id) to the top
+  const sortedProjects = [
+    ...projects.filter(p => [5,6,7].includes(p.id)),
+    ...projects.filter(p => ![5,6,7].includes(p.id))
+  ];
 
   return (
     <Section id="projects" aria-label="Featured projects">
@@ -20,7 +25,7 @@ const ProjectSection = () => {
         </Heading>
 
         <ProjectsGrid>
-          {projects.map((project, index) => (
+          {sortedProjects.map((project, index) => (
             <ProjectCard key={project.id} project={project} index={index} />
           ))}
         </ProjectsGrid>

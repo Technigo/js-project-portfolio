@@ -15,14 +15,6 @@
       "description": "My journey from finance to web development - a personal story about following your passion and making a career change at any age.",
       "image": "/images/article-career.png",
       "link": "https://www.linkedin.com/pulse/its-never-too-late-return-what-you-love-mhmd-qablany-0ueye/"
-    },
-    {
-      "id": 3,
-      "date": "November 2025",
-      "title": "Building My First Full-Stack Application",
-      "description": "A deep dive into my experience building a complete MERN stack application from scratch, including the challenges faced and lessons learned.",
-      "image": "/images/article-placeholder.png",
-      "link": "#"
     }
   ]
 }
