@@ -40,5 +40,36 @@
       "netlify": "https://denews.fartist.live/",
       "github": "https://github.com/qabalany/js-project-business-site"
     }
+    ,
+    {
+      "id": 5,
+      "name": "Happy Thoughts Messaging App",
+      "description": "A cheerful messaging app where users share what's making them happy right now. Features real-time posting, heart reactions, and a simple, uplifting interface.",
+      "image": "/images/Happythoughts-Screenshot.png",
+      "tags": ["React", "JavaScript", "CSS3"],
+      "position": "left",
+      "netlify": "https://h.fartist.live/",
+      "github": "https://github.com/qabalany/js-project-happy-thoughts"
+    },
+    {
+      "id": 6,
+      "name": "Movies App",
+      "description": "A movie discovery app showcasing popular films with details and images. Users can browse, view movie info, and explore trending titles in a visually engaging layout.",
+      "image": "/images/Movies-Screenshot.png",
+      "tags": ["React", "JavaScript", "CSS3"],
+      "position": "right",
+      "netlify": "https://movies.fartist.live/",
+      "github": "https://github.com/qabalany/js-project-movies"
+    },
+    {
+      "id": 7,
+      "name": "Todo App",
+      "description": "A simple and effective todo app for managing daily tasks. Add, complete, and track your tasks with a clean interface and instant feedback.",
+      "image": "/images/Todo-Screenshot.png",
+      "tags": ["React", "JavaScript", "CSS3"],
+      "position": "left",
+      "netlify": "https://wtw.fartist.live/",
+      "github": "https://github.com/qabalany/js-project-todo"
+    }
   ]
 }
