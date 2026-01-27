@@ -1,8 +1,31 @@
+import { GlobalStyle } from "./components/Styling/GlobalStyle"
+import { Header } from "./components/1.Header"
+import { Skills } from "./components/2.Skills"
+import { Project } from "./components/3.Projects"
+import { Tech } from "./components/4.Tech"
+// import { Articles } from "./components/5.Articles"
+import { Contact } from "./components/6.Contact"
+
+
+
 export const App = () => {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+
+      <GlobalStyle />
+
+      <Header />
+
+      <Skills />
+
+      <Tech />
+
+      <Project />
+
+      {/* <Articles /> */}
+
+      <Contact />
+
     </>
   )
 }
