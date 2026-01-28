@@ -1,4 +1,10 @@
 body {
-  background: pink;
-  color: hotpink;
+  background: rgb(247, 245, 245);
+  color: rgb(3, 0, 1);
+}
+
+
+.projectImage,
+.articleImage {
+  width: 400px;
 }
