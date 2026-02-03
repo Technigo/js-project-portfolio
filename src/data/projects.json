@@ -1,11 +1,26 @@
 {
   "projects": [
     {
+      "title": "Happy Thoughts",
+      "image": "/happy-thoughts.png",
+      "description": "A fullstack web app where users can share, like, edit, and delete thoughts. Built with React and a Node/Express API, featuring authentication, protected actions, real-time UI updates, and filtering and sorting of content.",
+      "tags": [
+        "React",
+        "Node.js & Express",
+        "MongoDB & Mongoose",
+        "REST API",
+        "Authentication",
+        "Global State Management (Zustand)",
+        "Styled components"
+      ],
+      "netlify": "https://happysharing.netlify.app/",
+      "github": "https://github.com/gabriellaberko/js-project-happy-thoughts/"
+    },  
+    {
       "title": "Weather App",
       "image": "/weather-app.png",
       "description": "A TypeScript-based weather app built with SMHI’s Open Data REST API. It displays the current weather conditions and weather forecast for any locations in Sweden. The project focuses on API integration, clean UI, and structured TypeScript code.",
       "tags": [
-        "JavaScript",
         "TypeScript",
         "REST API",
         "CSS",
@@ -13,28 +28,12 @@
       ],
       "netlify": "https://swe-weather-app.netlify.app/",
       "github": "https://github.com/gabriellaberko/js-project-weather-app"
-    },
-    {
-      "title": "Happy Thoughts",
-      "image": "/happy-thoughts.png",
-      "description": "A small app where users can share and like each others' messages. Built with React, styled-components, and a REST API. Features real-time UI updates, dynamic timestamps, and automatic re-fetching to stay in sync with the backend.",
-      "tags": [
-        "JavaScript",
-        "React",
-        "REST API",
-        "Styled components",
-        "CSS",
-        "HTML"
-      ],
-      "netlify": "https://happysharing.netlify.app/",
-      "github": "https://github.com/gabriellaberko/js-project-happy-thoughts/"
-    },    
+    },  
     {
       "title": "Movie Discovery App",
       "image": "/movies.png",
       "description": "A movie discovery app built with React that lets users browse popular movies, filter by genre, and navigate between views using dynamic routes. Styled with styled-components and powered by a public movie API.",
       "tags": [
-        "JavaScript",
         "React",
         "React Router",
         "Styled Components",
@@ -50,7 +49,6 @@
       "image": "/quiz-game.png",
       "description": "A quiz game built with TypeScript and Open Trivia Database’s REST API, styled with Tailwind CSS. Accessibility was a key focus and the app scored highly on Wave and Lighthouse tests, and supports full keyboard navigation.",
       "tags": [
-        "JavaScript",
         "TypeScript",
         "REST API",
         "CSS",
