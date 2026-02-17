@@ -1,0 +1,15 @@
+export const tech = [
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "TypeScript",
+  "React",
+  "Tailwind CSS",
+  "Node.js",
+  "MongoDB",
+  "APIs",
+  "Web Accessibility",
+  "GitHub",
+  "Figma",
+  "VS Code",
+];

@@ -1,8 +1,23 @@
+import React from "react";
+
+import { GlobalStyles } from "./styles/GlobalStyles";
+import { HeaderSection } from "./sections/HeaderSection";
+import { TechSection } from "./sections/TechSection";
+import { ProjectsSection } from "./sections/ProjectsSection";
+import { ContactSection } from "./sections/ContactSection";
+
+
 export const App = () => {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+      <GlobalStyles />
+      <HeaderSection />
+      <TechSection />
+      <ProjectsSection />
+      <ContactSection />
     </>
-  )
+  );
 }
+
+
+
