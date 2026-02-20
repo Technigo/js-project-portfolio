@@ -1,8 +1,25 @@
+import { Hero } from './components/Hero'
+import { Projects } from './components/Projects'
+import { Tech } from './components/Tech'
+import { Media } from './components/Media'
+import { Skills } from './components/Skills'
+import { Contact } from './components/Contact'
+import { GlobalStyles } from './components/GlobalStyles'
+
 export const App = () => {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+      <GlobalStyles />
+      <main>
+        <Hero />
+        <Tech />
+        <Projects />
+        <Skills />
+        <Media />
+        <Contact />
+      </main>
     </>
   )
 }
+
+export default App;

@@ -1,0 +1,78 @@
+{
+  "hero": {
+    "greeting": "Hello there, I'm",
+    "name": "Caspian",
+    "title": "Professional Generalist with Coding Capabilities",
+    "description": "I'm a pragmatic developer known for my broad experience in working across different industries. Be it with code, other tech or my interpersonal skills, I enjoy solving problems and driving progress in businesses.",
+    "images": [
+      {
+        "src": "/assets/Computer Image.webp",
+        "alt": "Desk setup with MacBook",
+        "position": "left"
+      },
+      {
+        "src": "/assets/IMG 3883 Original.webp",
+        "alt": "Portrait photo of Caspian Almerud",
+        "position": "center"
+      },
+      {
+        "src": "/assets/mountain-image.jpeg",
+        "alt": "Mountain landscape",
+        "position": "right"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "items": [
+      {
+        "id": "recipe-app",
+        "title": "Recipe app",
+        "description": "I've never been interested in food. The first time I invited my friends for dinner, we had hamburgers. Easy enough, right? Well, I hadn't yet found the dark magic that makes anyone a chef — recipes. Here's my take on making a recipe app of my own!",
+        "techStack": ["HTML5", "CSS3", "JavaScript"],
+        "liveDemo": "https://caspianrecepiesite.netlify.app/",
+        "viewCode": "https://github.com/casalm26/js-project-recipe-library",
+        "image": "/assets/recipe-website.svg",
+        "imageAlt": "Screenshot of the Recipe App showing a clean, modern interface with recipe cards and search functionality",
+        "isReversed": false
+      },
+      {
+        "id": "therapist-website",
+        "title": "Therapist client website",
+        "description": "A friend of mine reached out and wanted a facelift for his business website. We agreed on a couple of fundamentals: colour scheme, tone and basic functionality. Here's the result!",
+        "techStack": ["HTML5", "CSS3"],
+        "liveDemo": "https://sweet-mochi-6eb873.netlify.app/",
+        "viewCode": "https://github.com/casalm26/js-project-business-site",
+        "image": "/assets/therapy-website.svg",
+        "imageAlt": "Screenshot of the Therapist Website featuring a professional and calming design with appointment booking functionality",
+        "isReversed": true
+      }
+    ]
+  },
+  "media": {
+    "title": "Media",
+    "articles": [
+      {
+        "date": "2024-04-05",
+        "title": "The antifragility of mass",
+        "description": "Removing fragility doesn't mean something becomes antifragile. It means you've removed fragility. Afragile as some would say, or robust.",
+        "link": "https://caspianalmerud.medium.com/the-antifragility-of-mass-ab8c51fa0e85",
+        "image": "/assets/antifragility-of-mass.png"
+      },
+      {
+        "date": "2024-03-30",
+        "title": "You'll pay as much as you do to consume to get to the right people",
+        "description": "In a digital society, the network is the most important thing there is. With a whole lot more arguing than I'm going to present here, they made a compelling argument that the people you have around you are going to be the most important asset you have.",
+        "link": "https://caspianalmerud.medium.com/youll-pay-as-much-as-you-do-to-consume-to-get-to-the-right-people-35b6da66355b",
+        "image": "/assets/pay-for-network.png"
+      },
+      {
+        "date": "2024-03-23",
+        "title": "The Decision Box",
+        "description": "\"Don't make 1000 decisions when 1 will do\"",
+        "link": "https://caspianalmerud.medium.com/the-decision-box-4b32183ee1ea",
+        "image": "/assets/decision-box.png"
+      }
+    ]
+  }
+} 
