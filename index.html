@@ -8,6 +8,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
     <title>Caspian Almerud</title>
+    <!-- EMAX Image Optimizer -->
+  <script>
+  (function(){var P='https://img.caspianalmerud.se/img/1',S='https://img.caspianalmerud.se/api/status/1',D='caspianportfolio.netlify.app',T=2e3,M=3,K='emax_f';var f=+sessionStorage.getItem(K)||0;if(f>=M)return;var x=new XMLHttpRequest();x.open('GET',S,!0);x.timeout=T;x.onload=function(){if(x.status===200){r();o()}};x.onerror=x.ontimeout=function(){sessionStorage.setItem(K,''+(f+1))};x.send();function r(){document.querySelectorAll('img').forEach(function(i){w(i,'src');w(i,'data-src');s(i,'srcset');s(i,'data-srcset')});document.querySelectorAll('source').forEach(function(e){s(e,'srcset')})}function w(e,a){var v=e.getAttribute(a);if(!v)return;var n=u(v);if(n!==v)e.setAttribute(a,n)}function s(e,a){var v=e.getAttribute(a);if(!v)return;e.setAttribute(a,v.split(',').map(function(p){var t=p.trim().split(/\s+/);t[0]=u(t[0]);return t.join(' ')}).join(', '))}function u(v){try{var p=new URL(v,location.origin);if(p.hostname!==D)return v;if(!/\.(jpe?g|png|gif)(\?.*)?$/i.test(p.pathname))return v;return P+p.pathname}catch(e){return v}}function o(){if(!window.MutationObserver)return;new MutationObserver(function(m){m.forEach(function(n){n.addedNodes.forEach(function(d){if(d.nodeType===1){if(d.tagName==='IMG'){w(d,'src');w(d,'data-src');s(d,'srcset');s(d,'data-srcset')}var g=d.querySelectorAll?d.querySelectorAll('img'):[];g.forEach(function(i){w(i,'src');w(i,'data-src');s(i,'srcset');s(i,'data-srcset')})}})})}).observe(document.body,{childList:!0,subtree:!0})}})();
+  </script>
+  <!-- /EMAX Image Optimizer -->
   </head>
   <body>
     <div id="root"></div>
