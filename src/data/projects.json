@@ -1,33 +1,36 @@
 {
   "projects": [
     {
-      "title": "Happy Thoughts",
+      "title": "Trippio - A social travel planner",
+      "image": "/trippio.png",
+      "description": "A fullstack travel planning app where users can build flexible day-by-day itineraries, discover destinations, and connect with other travellers. Features user authentication, social follow system, trip sharing, and rich media support with custom image uploads and dynamic destination photos fetched from Unsplash and stored via Cloudinary.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Node.js & Express",
+        "MongoDB",
+        "Cloudinary",
+        "Zustand",
+        "Tailwind"
+      ],
+      "netlify": "https://trippio.netlify.app/",
+      "github": "https://github.com/gabriellaberko/project-final"
+    },  
+    {
+      "title": "Happy Thoughts - A fullstack message app",
       "image": "/happy-thoughts.png",
       "description": "A fullstack web app where users can share, like, edit, and delete thoughts. Built with React and a Node/Express API, featuring authentication, protected actions, real-time UI updates, and filtering and sorting of content.",
       "tags": [
         "React",
         "Node.js & Express",
-        "MongoDB & Mongoose",
-        "REST API",
+        "MongoDB",
         "Authentication",
-        "Global State Management (Zustand)",
+        "Zustand",
         "Styled components"
       ],
       "netlify": "https://happysharing.netlify.app/",
       "github": "https://github.com/gabriellaberko/js-project-happy-thoughts/"
     },  
-        {
-      "title": "To-Do App",
-      "image": "to-do-app.png",
-      "description": "A responsive task manager built with React and Zustand for global state management. Users can add, complete, and delete tasks while viewing live task counts and a dynamic chart summarizing the progress.",
-      "tags": [
-        "React",
-        "Global State Management (Zustand)",
-        "Styled components"
-      ],
-      "netlify": "https://planiture.netlify.app/",
-      "github": "https://github.com/gabriellaberko/js-project-todo"
-    }, 
     {
       "title": "Weather App",
       "image": "/weather-app.png",
@@ -41,6 +44,18 @@
       "netlify": "https://swe-weather-app.netlify.app/",
       "github": "https://github.com/gabriellaberko/js-project-weather-app"
     },  
+    {
+      "title": "To-Do App",
+      "image": "to-do-app.png",
+      "description": "A responsive task manager built with React and Zustand for global state management. Users can add, complete, and delete tasks while viewing live task counts and a dynamic chart summarizing the progress.",
+      "tags": [
+        "React",
+        "Zustand",
+        "Styled components"
+      ],
+      "netlify": "https://planiture.netlify.app/",
+      "github": "https://github.com/gabriellaberko/js-project-todo"
+    }, 
     {
       "title": "Movie Discovery App",
       "image": "/movies.png",
