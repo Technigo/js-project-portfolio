@@ -1,28 +1,102 @@
 {
   "projects": [
     {
-      "name": "Business site",
-      "image": "https://images.unsplash.com/photo-1557008075-7f2c5efa4cfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2497&q=80",
+      "title": "Trippio - A social travel planner",
+      "image": "/trippio.png",
+      "description": "A fullstack travel planning app where users can build flexible day-by-day itineraries, discover destinations, and connect with other travellers. Features user authentication, social follow system, trip sharing, and rich media support with custom image uploads and dynamic destination photos fetched from Unsplash and stored via Cloudinary.",
       "tags": [
-        "HTML5",
-        "CSS3",
-        "JavaScript"
+        "React",
+        "TypeScript",
+        "Node.js & Express",
+        "MongoDB",
+        "Cloudinary",
+        "Zustand",
+        "Tailwind"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://trippio.netlify.app/",
+      "github": "https://github.com/gabriellaberko/project-final"
+    },  
+    {
+      "title": "Happy Thoughts - A fullstack message app",
+      "image": "/happy-thoughts.png",
+      "description": "A fullstack web app where users can share, like, edit, and delete thoughts. Built with React and a Node/Express API, featuring authentication, protected actions, real-time UI updates, and filtering and sorting of content.",
+      "tags": [
+        "React",
+        "Node.js & Express",
+        "MongoDB",
+        "Authentication",
+        "Zustand",
+        "Styled components"
+      ],
+      "netlify": "https://happysharing.netlify.app/",
+      "github": "https://github.com/gabriellaberko/js-project-happy-thoughts/"
+    },  
+    {
+      "title": "Weather App",
+      "image": "/weather-app.png",
+      "description": "A TypeScript-based weather app built with SMHI’s Open Data REST API. It displays the current weather conditions and weather forecast for any locations in Sweden. The project focuses on API integration, clean UI, and structured TypeScript code.",
+      "tags": [
+        "TypeScript",
+        "REST API",
+        "CSS",
+        "HTML"
+      ],
+      "netlify": "https://swe-weather-app.netlify.app/",
+      "github": "https://github.com/gabriellaberko/js-project-weather-app"
+    },  
+    {
+      "title": "To-Do App",
+      "image": "to-do-app.png",
+      "description": "A responsive task manager built with React and Zustand for global state management. Users can add, complete, and delete tasks while viewing live task counts and a dynamic chart summarizing the progress.",
+      "tags": [
+        "React",
+        "Zustand",
+        "Styled components"
+      ],
+      "netlify": "https://planiture.netlify.app/",
+      "github": "https://github.com/gabriellaberko/js-project-todo"
+    }, 
+    {
+      "title": "Movie Discovery App",
+      "image": "/movies.png",
+      "description": "A movie discovery app built with React that lets users browse popular movies, filter by genre, and navigate between views using dynamic routes. Styled with styled-components and powered by a public movie API.",
+      "tags": [
+        "React",
+        "React Router",
+        "Styled Components",
+        "REST API",
+        "CSS",
+        "HTML"
+      ],
+      "netlify": "https://the-movie-lab.netlify.app/",
+      "github": "https://github.com/gabriellaberko/js-project-movies"
+    },
+        {
+      "title": "Accessible Quiz Game",
+      "image": "/quiz-game.png",
+      "description": "A quiz game built with TypeScript and Open Trivia Database’s REST API, styled with Tailwind CSS. Accessibility was a key focus and the app scored highly on Wave and Lighthouse tests, and supports full keyboard navigation.",
+      "tags": [
+        "TypeScript",
+        "REST API",
+        "CSS",
+        "HTML",
+        "Tailwind"
+      ],
+      "netlify": "https://quizbonanza.netlify.app/",
+      "github": "https://github.com/gabriellaberko/js-project-accessibility"
     },
     {
-      "name": "Weather app",
-      "image": "https://images.unsplash.com/photo-1520792532857-293bd046307a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2370&q=80",
+      "title": "Recipe Library",
+      "image": "/recipe-library.png",
+      "description": "This recipe library project is built upon Spoonacular’s REST API. It features search, sorting, and filtering, as well as functionality to save favorite recipes. Local storage is used to cache previously fetched recipes and the user’s favorite recipes.",
       "tags": [
-        "HTML5",
-        "CSS3",
         "JavaScript",
-        "TypeScript",
-        "APIs"
+        "REST API",
+        "CSS",
+        "HTML"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://js-recipe-library.netlify.app/",
+      "github": "https://github.com/gabriellaberko/js-project-recipe-library"
     }
   ]
 }

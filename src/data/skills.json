@@ -1,0 +1,42 @@
+{
+  "skills": [
+    {
+      "title": "Languages",
+      "skills": [
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "CSS3",
+        "HTML5",
+        "SQL"
+      ]
+    },
+    {
+      "title": "Frontend",
+      "skills": [
+        "React & Global State Management",
+        "API Integration",
+        "Responsive Web Design",
+        "Web Accessibility",
+        "Tailwind",
+        "Git"
+      ]
+    },
+    {
+      "title": "Backend",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "MongoDB"
+      ]
+    },
+    {
+      "title": "Analytics",
+      "skills": [
+        "Google Tag Manager",
+        "BigQuery",
+        "Google Analytics 4",
+        "A/B Testing"
+      ]
+    }
+  ]
+}
