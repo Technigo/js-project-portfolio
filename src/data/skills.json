@@ -1,0 +1,42 @@
+{
+  "skills": [
+    {
+      "group": "Languages",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "JSON"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "React & Global State Management",
+        "API Integration",
+        "Responsive Web Design",
+        "Web Accessibility",
+        "Tailwind",
+        "Git"
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        "Node.js",
+        "Express.js",
+        "MongoDB"
+      ]
+    },
+    {
+      "group": "More",
+      "items": [
+        "Strategy",
+        "Process design",
+        "Agile methodology",
+        "Project management"
+      ]
+    }
+  ]
+}

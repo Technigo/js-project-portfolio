@@ -1,8 +1,34 @@
+import { Hero } from "./components/Hero"
+import { Tech } from "./components/Tech"
+import { FeaturedProjects } from "./components/FeaturedProjects"
+import { Skills } from "./components/Skills"
+import { MyWords } from "./components/MyWords"
+import { Contact } from "./components/Contact"
+import { GlobalStyle } from "./components/GlobalStyle.jsx"
+import { theme } from "./components/theme.js"
+import { ThemeProvider } from "styled-components"
+
+
 export const App = () => {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+      <ThemeProvider theme={theme}>
+        <GlobalStyle />
+        <a href="#main" className="skip-link">Skip to main content</a>
+        <Hero />
+        <main id="main" tabIndex={-1}>
+
+          <Tech />
+
+          <FeaturedProjects />
+
+          <Skills />
+
+          <MyWords />
+
+          <Contact />
+        </main>
+      </ThemeProvider>
     </>
   )
 }
