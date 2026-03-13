@@ -5,7 +5,7 @@ import SkillCategory from "./SkillCategory";
 const SkillsSection = styled.section`
   background-color: #000;
   color: #fff;
-  padding: 60px 16px 80px;
+  padding: 40px 16px 56px;
 `;
 
 /* Section heading */
@@ -52,8 +52,10 @@ export default function SkillsData() {
             "HTML5",
             "CSS3",
             "Javascript ES6",
+            "TypeScript",
             "React",
             "React Router",
+            "Tailwind CSS",
             "Node.js",
             "Express",
             "Styled Components",

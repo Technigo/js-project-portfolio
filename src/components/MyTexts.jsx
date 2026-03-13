@@ -16,11 +16,11 @@ const MyWordSection = styled.section`
 const MyWordTitle = styled.h2`
   color: black;
   text-align: center;
-  padding-bottom: 20px;
-  padding-top: 40px;
+  padding-bottom: 16px;
+  padding-top: 32px;
 
   @media (min-width: 768px) {
-    padding: 70px;
+    padding: 40px;
   }
 `;
 

@@ -8,7 +8,7 @@ import sunflowerImg from "../assets/sunflower.jpg";
   Uses flex layout so child elements can be reordered on mobile.
 */
 const HeroSection = styled.section`
-  padding: 40px 16px;
+  padding: 24px 16px;
   text-align: center;
   background-color: #ffffff;
   color: black;
@@ -42,13 +42,13 @@ const Name = styled.h1`
 /* Subtitle/tagline describing the person */
 const Tagline = styled.h3`
   max-width: 750px;
-  margin: 0 auto 16px;
+  margin: 48px auto 16px;
   padding: 0;
   text-align: center;
 
   @media (min-width: 768px) {
     text-align: center;
-    padding-top: 20px;
+    padding-top: 10px;
     padding-left: 30px;
     padding-right: 30px;
   }
@@ -61,15 +61,15 @@ const Tagline = styled.h3`
 /* Main descriptive paragraph */
 const Text = styled.p`
   text-align: left;
-  max-width: 750px;
+  max-width: 960px;
   margin: 0 auto;
   padding-left: 10px;
   padding-right: 10px;
 
   @media (min-width: 768px) {
     text-align: center;
-    padding-left: 70px;
-    padding-right: 70px;
+    padding-left: 40px;
+    padding-right: 40px;
   }
 
   /* Mobile: shown after the images */
@@ -84,12 +84,12 @@ const HeroImages = styled.div`
   width: 100%;
   max-width: 650px;
   height: 350px;
-  margin: 0 auto 70px;
+  margin: 0 auto 40px;
 
   @media (max-width: 767px) {
     max-width: 320px;
     height: 200px;
-    margin-bottom: 40px;
+    margin-bottom: 24px;
     order: 4;
   }
 `;
@@ -182,14 +182,21 @@ export default function Hero() {
       </HeroImages>
 
       <Tagline>
-        Agnes is a creative developer with a background in social work.
+        Developer, digital service designer, and bridge between people and
+        technology.
       </Tagline>
 
       <Text>
-        After exploring the world and working with people, she became a social
-        worker driven by empathy and a desire to make a difference. Today, she
-        combines that understanding with her passion for design and technology
-        to create meaningful, user-centered digital solutions.
+        After exploring the world and working with people, I became a social
+        worker driven by empathy and a desire to make a difference. Today, I
+        combine that understanding with my passion for design and technology to
+        create meaningful, user-centered digital solutions. I'm currently
+        completing a bachelor's in Digital Service Development, graduating
+        spring 2026. The programme covers the full journey from idea and
+        prototype to finished digital service — with a focus on UX, interaction
+        design, web development, digital strategy, and how technology creates
+        value for users, organizations, and society. I act as a bridge between
+        technology and people.
       </Text>
     </HeroSection>
   );

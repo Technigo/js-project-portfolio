@@ -17,17 +17,19 @@ const ProjectCardWrapper = styled.article`
   max-width: 1200px;
   margin: 16px auto;
   border-radius: 12px;
-  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  transition: box-shadow 0.3s ease, transform 0.3s ease, border-left 0.3s ease;
+  border-left: 4px solid transparent;
 
   &:hover {
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
     transform: translateY(-2px);
+    border-left: 4px solid #C07A57;
   }
 
   @media (min-width: 1024px) {
     flex-direction: ${({ reverse }) => (reverse ? "row-reverse" : "row")};
     gap: 20px;
-    padding: 60px 80px;
+    padding: 36px 60px;
   }
 `;
 

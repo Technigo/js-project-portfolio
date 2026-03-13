@@ -23,9 +23,10 @@ const NavInner = styled.div`
 const Logo = styled.a`
   font-size: 20px;
   font-weight: 700;
-  color: #000;
+  color: #C07A57;
   text-decoration: none;
   letter-spacing: -0.5px;
+  font-family: "Playfair Display", serif;
 `;
 
 const NavLinks = styled.div`
@@ -56,7 +57,7 @@ const NavLink = styled.a`
   letter-spacing: 0.3px;
 
   &:hover {
-    color: #000;
+    color: #C07A57;
   }
 `;
 

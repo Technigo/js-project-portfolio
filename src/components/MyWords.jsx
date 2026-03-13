@@ -23,23 +23,23 @@ const MyWordWrapper = styled.article`
   @media (min-width: 1024px) {
     display: flex;
     flex-direction: row;
-    align-items: flex-start;
+    align-items: center;
     background-color: white;
-    padding-left: 150px;
-    padding-right: 70px;
-    padding-bottom: 70px;
-    gap: 90px;
+    padding-left: 80px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+    gap: 48px;
   }
 
   @media (min-width: 768px) {
     display: flex;
     flex-direction: row;
-    align-items: flex-start;
+    align-items: center;
     background-color: white;
-    padding-left: 60px;
-    padding-right: 30px;
-    padding-bottom: 20px;
-    gap: 20px;
+    padding-left: 40px;
+    padding-right: 24px;
+    padding-bottom: 16px;
+    gap: 24px;
   }
 `;
 
@@ -64,10 +64,10 @@ const ProjectImage = styled.img`
 
   @media (min-width: 768px) {
     width: 100%;
-    height: 420px;
+    height: 280px;
   }
   @media (min-width: 1024px) {
-    max-height: 300px;
+    height: 280px;
   }
 `;
 
@@ -76,47 +76,25 @@ const ContentCol = styled.div`
   flex: 1;
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   text-align: left;
+  gap: 12px;
 
-  > span {
-    margin-bottom: 20px;
-  }
-
-  > h3 {
-    margin-bottom: 16px;
-  }
-
-  > p {
-    margin-bottom: 10px;
-    line-height: 1.6;
+  h3 {
+    font-size: 18px;
   }
 
   @media (min-width: 768px) {
-    padding-right: 80px;
-    margin-bottom: 0px;
-
-    > span {
-      margin-bottom: 0;
-    }
-  }
-  @media (min-width: 1024px) {
-    > span {
-      margin-bottom: 10px;
-    }
-    p {
-      margin-bottom: 35px;
+    padding-right: 40px;
+    h3 {
+      font-size: 20px;
     }
   }
 `;
 
 /* Wrapper for the link button */
 const ButtonsWrapper = styled.div`
-  margin-top: 15px;
   align-items: flex-start;
-
-  @media (min-width: 768px) {
-    margin-top: 0px;
-  }
 `;
 
 /* Icon used inside the link button */

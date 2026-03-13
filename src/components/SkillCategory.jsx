@@ -27,7 +27,7 @@ const SkillTag = styled.h3`
   width: 150px;
   padding: 2px;
   border-radius: 5px;
-  border: 1px solid #fff;
+  border: 1px solid #C07A57;
   font-size: 16px;
   font-weight: 600;
   align-items: flex-start;

@@ -5,7 +5,8 @@ import styled from "styled-components";
 
 const Talktitle = styled.h2`
   margin: 0 0 10px;
-  padding-top: 60px;
+  padding-top: 0;
+  color: #C07A57;
 `;
 
 const AgnesImage = styled.img`
@@ -25,7 +26,7 @@ const Contact = styled.footer`
   gap: 24px;
   background-color: #111;
   color: white;
-  padding: 60px 20px 80px;
+  padding: 40px 20px 60px;
   width: 100%;
 `;
 
@@ -39,7 +40,7 @@ const ContactList = styled.ul`
 `;
 
 const Li = styled.li`
-  font-size: 18px;
+  font-size: 14px;
   font-weight: 500;
   line-height: 1.6;
   text-align: center;
@@ -56,7 +57,7 @@ const Li = styled.li`
   }
 
   @media (min-width: 768px) {
-    font-size: 24px;
+    font-size: 16px;
   }
 `;
 
@@ -81,6 +82,9 @@ export default function LetsTalk() {
   return (
     <Contact id="contact">
       <Talktitle>Let's Talk</Talktitle>
+      <p style={{ color: "#aaa", margin: 0, maxWidth: "400px", lineHeight: 1.6 }}>
+        Open to new opportunities — let's create something great together.
+      </p>
 
       <AgnesImage src={agnes2Img} alt="Agnes Sjösten" />
       <ContactList>

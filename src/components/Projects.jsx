@@ -30,7 +30,7 @@ const ProjectsTitle = styled.h2`
   padding: 20px 0 10px;
 
   @media (min-width: 768px) {
-    padding: 80px 0 40px;
+    padding: 40px 0 24px;
   }
 `;
 
@@ -38,7 +38,7 @@ const ProjectsTitle = styled.h2`
 const ButtonWrapper = styled.div`
   text-align: center;
   margin-top: 10px;
-  padding-bottom: 60px;
+  padding-bottom: 36px;
 `;
 
 /* Button used to toggle showing more or fewer projects */
