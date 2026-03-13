@@ -84,8 +84,8 @@ const allProjects = [
     imageSrc: FinalImg,
     imageAlt: "Screenshot of the final full-stack project",
     tags: ["React", "Node.js", "Express", "MongoDB", "Zustand"],
-    liveUrl: "https://movie-app-reactrouter.netlify.app/",
-    codeUrl: "https://github.com/AgnesSj01/js-project-movies",
+    liveUrl: "https://agnesfinal-project.netlify.app/",
+    codeUrl: "https://github.com/AgnesSj01/project-final",
     reverse: true,
   },
   {
