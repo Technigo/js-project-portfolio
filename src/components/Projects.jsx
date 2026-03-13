@@ -16,6 +16,7 @@ import ArrowDownIcon from "../assets/icons/ArrowDown.svg";
 import Happy from "../assets/HappyThoughts2.png";
 import MovieImg from "../assets/Movie-app.png";
 import Todoapp from "../assets/Todoapp.png";
+import FinalImg from "../assets/final.png";
 
 /* Wrapper section for the entire projects area */
 const ProjectsSection = styled.section`
@@ -56,7 +57,9 @@ const MoreButton = styled.button`
   align-items: center;
   justify-content: center;
   gap: 10px;
-  transition: background-color 0.2s, transform 0.2s;
+  transition:
+    background-color 0.2s,
+    transform 0.2s;
 
   &:hover {
     background-color: #333;
@@ -74,6 +77,25 @@ const IconImage = styled.img`
 `;
 
 const allProjects = [
+  {
+    title: "Final Project – Full-Stack Web Application",
+    description:
+      "A full-stack web application planned, built, and deployed independently as the capstone project of the Frontend Developer programme. Built with React on the frontend and Node.js with Express on the backend, connected via a RESTful API. Includes user authentication, global state management, responsive design, and accessibility considerations.",
+    imageSrc: FinalImg,
+    imageAlt: "Screenshot of the final full-stack project",
+    tags: [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST API",
+      "Auth",
+      "Zustand",
+    ],
+    liveUrl: "",
+    codeUrl: "",
+    reverse: true,
+  },
   {
     title: "Movie-App",
     description:
