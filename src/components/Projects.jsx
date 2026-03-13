@@ -78,22 +78,14 @@ const IconImage = styled.img`
 
 const allProjects = [
   {
-    title: "Final Project – Full-Stack Web Application",
+    title: "Full-Stack Web Application",
     description:
-      "A full-stack web application planned, built, and deployed independently as the capstone project of the Frontend Developer programme. Built with React on the frontend and Node.js with Express on the backend, connected via a RESTful API. Includes user authentication, global state management, responsive design, and accessibility considerations.",
+      "A full-stack web application planned, built, and deployed independently as the capstone project of the Frontend Developer programme. Built with React, Node.js, Express, and MongoDB — featuring user authentication, global state management, and responsive design.",
     imageSrc: FinalImg,
     imageAlt: "Screenshot of the final full-stack project",
-    tags: [
-      "React",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "REST API",
-      "Auth",
-      "Zustand",
-    ],
-    liveUrl: "",
-    codeUrl: "",
+    tags: ["React", "Node.js", "Express", "MongoDB", "Zustand"],
+    liveUrl: "https://movie-app-reactrouter.netlify.app/",
+    codeUrl: "https://github.com/AgnesSj01/js-project-movies",
     reverse: true,
   },
   {
