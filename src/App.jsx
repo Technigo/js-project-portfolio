@@ -1,8 +1,35 @@
-export const App = () => {
+import styled from "styled-components";
+import Header from "./sections/Header";
+import { GlobalStyles } from "./GlobalStyles";
+import Footer from "./sections/Footer";
+import FeaturedProjects from "./sections/FeaturedProjects";
+import Skills from "./sections/Skills";
+import Tech from "./sections/Tech";
+
+const OuterWrapper = styled.div`
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  padding-bottom: 2rem;
+`;
+
+function App() {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+      <GlobalStyles />
+      <OuterWrapper>
+        <Header />
+          <Skills />
+          <FeaturedProjects />
+          <Tech />
+      </OuterWrapper>
+      <Footer />
     </>
   )
 }
+
+export default App;
