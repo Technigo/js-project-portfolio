@@ -1,8 +1,29 @@
+import Navigation from './components/Navigation';
+import IntroSection from './components/IntroSection';
+import AboutMeNew from './components/AboutMeNew';
+import Skills from './components/Skills';
+import Projects from './components/Projects';
+import GetInTouch from './components/GetInTouch';
+import Footer from './components/Footer';
+
+import { useEffect } from 'react';
+
 export const App = () => {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+      <Navigation />
+      <main>
+        <IntroSection />
+        <AboutMeNew />
+        <Skills />
+        <Projects />
+        <GetInTouch />
+      </main>
+      <Footer />
     </>
-  )
-}
+  );
+};

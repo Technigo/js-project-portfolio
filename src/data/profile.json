@@ -1,0 +1,82 @@
+{
+  "title": "FRONTEND DEVELOPER",
+  "descriptionShort": "I'm always excited to tackle challenges in designing interfaces and bringing them to life through code. I thrive when working with UX and accessibility-driven development, and I'm eager to dive deeper into AI technologies! I’m particularly curious about how we design experiences not just for people, but for the collaboration between users and agents, and what intuitive, meaningful interaction looks like in that context. Ready to build increíble things together? ¡Hablemos!",
+  "descriptionShortSales": "I’m a passionate developer with a background in digital design—always excited to tackle challenges in designing interfaces and bringing them to life through code. I thrive when working with UX-driven code and am always eager to dive deeper into backend development. Away from the computer, you’ll find me running trails and rocking motherhood. Ready to build increíble things together? ¡Hablemos!",
+  "descriptionLong": "My journey in IT began with digital design \u2013 a safe entry into the IT world for someone like me, who struggled with internal doubts and stereotypes. Did I really belong in development?\n\nMy background in digital design not only gave me solid knowledge in accessibility and UX but also shaped me into the developer I am today \u2013 one with a keen eye for visual design. Now, after two years of dedicated studies in frontend development, during which I also had the opportunity to work with backend technologies, there\u2019s no longer any doubt in my mind that there\u2019s a place for me in this industry.\n\nMy journey has strengthened my self-confidence, sparked my ambition to grow into a full-stack role, and made it natural for me to advocate for more women to step confidently into IT.\n\nNow, I look forward to further strengthening my skills, exploring new languages and technologies, and contributing my expertise to an innovative team!",
+  "image": "/profile.jpg",
+  "hoverImg": "/imgHover.svg",
+  "descriptionImg": "image of Casandra",
+  "descriptionHoverImg": "Illustration of peruvian women with hat",
+  "email": "casandra.c.gustafsson@gmail.com",
+  "phone": "+46 701 234 567",
+  "skills": {
+    "code": [
+      "HTML5",
+      "CSS3",
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "React",
+      "Vue.js",
+      "Alpine.js",
+      "HTMX",
+      "Three.js",
+      "Node.js",
+      "Express.js",
+      "Django",
+      "Django Cotton",
+      "MongoDB",
+      "Styled Components",
+      "Zustand",
+      "REST API & API Integrations",
+      "Authentication JWT", 
+      "Pytest"
+    ],
+    "toolbox": [
+      "Git & GitHub",
+      "GitHub CoPilot",
+      "Cursor",
+      "Postman",
+      "Vite",
+      "Cloudinary",
+      "Multer",
+      "Composer",
+      "Figma",
+      "Adobe Illustrator"
+    ],
+    "upcoming": [
+      "AI Experience Design",
+      "AI Product Development",
+      "AI-Assisted Development",
+      "Backend Architecture",
+      "Test-Driven Development"
+    ],
+    "more": [
+      "Agile Methodology (Scrum)",
+      "UX Design",
+      "Web Accessibility (WCAG)",
+      "Responsive Design",
+      "State Management", 
+      "IT Consulting",
+      "Workshop Facilitation",
+      "Change Management"
+    ]
+  },
+  "socialMedia": {
+    "github": {
+      "url": "https://github.com/HolaCarmensita",
+      "icon": "/github.svg"
+    },
+    "linkedin": {
+      "url": "https://www.linkedin.com/in/casandra-gustafsson/",
+      "icon": "/linkedIn.svg"
+    },
+    "stackoverflow": {
+      "url": "https://stackoverflow.com/users/22833434/casandra-gustafsson",
+      "icon": "/stackoverflow.svg"
+    },
+    "instagram": {
+      "url": "https://www.instagram.com/casandragustafsson/",
+      "icon": "/instagram.svg"
+    }
+  }
+}
