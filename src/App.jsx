@@ -1,8 +1,25 @@
-export const App = () => {
+// src/App.jsx
+import React from 'react';
+import NavBar from './components/NavBar';
+import HeaderSection from './sections/HeaderSection';
+import TechSection   from './sections/TechSection';
+import ArticlesSection from './sections/ArticlesSection';
+import SkillsSection   from './sections/SkillsSection';
+import ProjectsSection from './sections/ProjectsSection';
+import ContactSection  from './sections/ContactSection';
+
+export default function App() {
   return (
     <>
-      <h1>Portfolio</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, laborum! Maxime animi nostrum facilis distinctio neque labore consectetur beatae eum ipsum excepturi voluptatum, dicta repellendus incidunt fugiat, consequatur rem aperiam.</p>
+      <NavBar />
+      <main id="main-content">
+        <HeaderSection />
+      <TechSection />
+      <ProjectsSection />
+      <SkillsSection />
+      <ArticlesSection />
+      <ContactSection />
+      </main>
     </>
-  )
+  );
 }
