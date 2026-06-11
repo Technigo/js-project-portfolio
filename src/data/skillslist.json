@@ -1,0 +1,48 @@
+[
+  {
+    "title": "Code",
+    "items": [
+      "HTML5",
+      "CSS3",
+      "Javascript ES6",
+      "JSX",
+      "React",
+      "React Hooks",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Mongoose",
+      "NoSQL",
+      "Styled components",
+      "GitHub"
+    ]
+  },
+  {
+    "title": "Toolbox",
+    "items": [
+      "Figma",
+      "Protopie",
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Adobe AfterEffects",
+      "Jira",
+      "Slack",
+      "Notion"
+    ]
+  },
+  {
+    "title": "Upcoming",
+    "items": ["Next.js", "PostgreSQL"]
+  },
+  {
+    "title": "More",
+    "items": [
+      "Human-centered design",
+      "Communication",
+      "UX/UI Design",
+      "Prototyping",
+      "Development",
+      "Agile methodology"
+    ]
+  }
+]
