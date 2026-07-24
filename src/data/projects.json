@@ -1,28 +1,93 @@
 {
   "projects": [
     {
-      "name": "Business site",
-      "image": "https://images.unsplash.com/photo-1557008075-7f2c5efa4cfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2497&q=80",
-      "tags": [
-        "HTML5",
-        "CSS3",
-        "JavaScript"
-      ],
-      "netlify": "link",
-      "github": "link"
+      "name": "Happy Thoughts",
+      "image": "/happy_thoughts.avif",
+      "desc": "Happy Thoughts is a full-stack web app where users can share and like short, uplifting messages. It features user authentication, real-time updates, and a clean, responsive interface styled with Tailwind CSS.",
+      "tags": ["HTML5", "CSS3", "JavaScript", "React.js", "API", "TailwindCSS"],
+      "netlify": "https://js-project-happy-thoughts.netlify.app",
+      "github": "https://github.com/osckli990/js-project-happy-thoughts",
+      "id": "p-1"
     },
     {
-      "name": "Weather app",
-      "image": "https://images.unsplash.com/photo-1520792532857-293bd046307a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2370&q=80",
+      "name": "API Project",
+      "image": "/article-api.avif",
+      "desc": "A RESTful API built with Express.js, allowing users to perform CRUD operations on a MongoDB database. It includes user authentication and validation using Mongoose. Connected to the Happy Thoughts project.",
+      "tags": ["Express.js", "MongoDB", "Mongoose", "JavaScript", "API"],
+      "netlify": "",
+      "github": "https://github.com/Technigo/js-project-api",
+      "id": "p-1_25"
+    },
+    {
+      "name": "Todo webbapp",
+      "image": "/article-todo.avif",
+      "desc": "A simple todo application built with React, allowing users to add, remove, and edit tasks. A deepdive into global state management using Zustand, a small and fast state management library for react",
+      "tags": ["HTML5", "CSS3", "JavaScript", "React.js", "API", "Zustand"],
+      "netlify": "https://oscar-todo.netlify.app/",
+      "github": "https://github.com/osckli990/js-project-todo",
+      "id": "p-1_5"
+    },
+    {
+      "name": "Portfolio",
+      "image": "/article-portfolio.avif",
+      "desc": "The portfolio you are currently looking at! Made through JSON, such as this text, and JavaScript and React to handle components and states. Monitored with a the testing framework Vitest",
       "tags": [
         "HTML5",
         "CSS3",
         "JavaScript",
-        "TypeScript",
-        "APIs"
+        "React.js",
+        "JSON",
+        "Vitest",
+        "TailwindCSS"
       ],
-      "netlify": "link",
-      "github": "link"
+      "netlify": "https://oscars-js-portfolio.netlify.app",
+      "github": "https://github.com/osckli990/js-project-portfolio",
+      "id": "p-2"
+    },
+    {
+      "name": "Recipe library",
+      "image": "/article-recipe.avif",
+      "desc": "Using Spoonacular's complex-search API to gather specific recipes, then using JavaScript to sort through different alternatives, independently and together. Inlcludes     pagination/infinite scrolling (well, until the api's daily limit)",
+      "tags": ["HTML5", "CSS3", "JavaScript", "API"],
+      "netlify": "https://js-project-recipe-library.netlify.app",
+      "github": "https://github.com/osckli990/js-project-recipe-library",
+      "id": "p-3"
+    },
+    {
+      "name": "Weather app",
+      "image": "/article-weather.avif",
+      "desc": "A mob-programming project and weather application that enables the user to retrieve weather information from any city, inlucing general location-tracking, through OpenWeather's API",
+      "tags": ["HTML5", "CSS3", "JavaScript", "TypeScript", "API"],
+      "netlify": "https://watherrr.netlify.app",
+      "github": "https://github.com/alex91-html/js-project-weather-app",
+      "id": "p-4"
+    },
+    {
+      "name": "Accessibility site",
+      "image": "/article-acces.avif",
+      "desc": "Another project done in mob-programming. The site has a rudementary design but follows different guidelines to allow accessibility for different disabilities or conditions",
+      "tags": ["HTML5", "CSS3", "JavaScript", "WCAG", "W3C", "WAI"],
+      "netlify": "https://js-project-accessibility.netlify.app",
+      "github": "https://github.com/osckli990/js-project-accessibility",
+      "id": "p-5"
+    },
+    {
+      "name": "Movie site",
+      "image": "/article-movie.avif",
+      "desc": "Multi-page movie site with a simple design, using React and API to fetch data from The Movie Database (TMDB). Includes a search function and pagination.",
+      "tags": ["HTML5", "CSS3", "JavaScript", "React.js", "API"],
+      "netlify": "https://js-movie-react-oscar.netlify.app",
+      "github": "https://github.com/osckli990/js-project-movies",
+      "id": "p-7"
+    },
+    {
+      "name": "First project",
+      "image": "/article-first.avif",
+      "desc": "My first web project! A front-end project with an introduction to design, while utilizing a form with simple validation and site functions, like a dark-mode",
+      "tags": ["HTML5", "CSS3", "JavaScript"],
+      "netlify": "https://js-project-business-site.netlify.app",
+      "github": "https://github.com/osckli990/js-project-business-site",
+      "id": "p-8"
     }
   ]
 }

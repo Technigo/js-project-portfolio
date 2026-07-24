@@ -1,0 +1,24 @@
+{
+  "tech": [
+    {
+      "names": ["HTML", "CSS", "Flexbox", "Web Accessibility"],
+      "title": "Basic",
+      "id": "t-1"
+    },
+    {
+      "names": ["Javascript", "JSX", "Node.js", "Mongo DB", "API's"],
+      "title": "Backend",
+      "id": "t-2"
+    },
+    {
+      "names": ["JavaScript", "React", "React Hooks"],
+      "title": "Frontend",
+      "id": "t-3"
+    },
+    {
+      "names": ["Mob-programming", "Pair-programming", "Github", "Git"],
+      "title": "Methods",
+      "id": "t-4"
+    }
+  ]
+}
