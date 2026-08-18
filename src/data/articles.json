@@ -1,0 +1,25 @@
+{
+  "articles": [
+    {
+      "name": "From Content Creator to Web Developer",
+      "info": "I recently made the choice to switch career path. It was a hard decision but today 2,5 month later I can say that I so glad that i took this step and found a passion in coding.",
+      "image": "/images/articles/Article-carerr-change.png",
+      "date": "Nov 14th",
+      "link": "https://www.linkedin.com/feed/update/urn:li:activity:7393693049324814336/"
+    },
+    {
+      "name": "How to cope with being an imposter",
+      "info": "This new course haven’t always been easy and fun, and a lot of the time you can feel like an imposter. To start over can be very difficult but you have to remember that every journey has it’s obstacles. How you tackle those obstacles is what makes the diffrence.",
+      "image": "/images/articles/Article-imposter.jpg",
+      "date": "Nov 14th",
+      "link": "https://www.linkedin.com/feed/update/urn:li:activity:7393693049324814336/"
+    },
+    {
+      "name": "Best ways to learn as a newbie",
+      "info": "As a newbie in the tech world it can seem very overwhelming. But I have a few tips that can help you on your coding journey. First of all try to be comfortable with not understanding right now: you will get there and understand that it might take time. Tools to help:  AI, W3schools, youtube ...",
+      "image": "/images/articles/Article-newbie.jpg",
+      "date": "Nov 14th",
+      "link": "https://www.linkedin.com/feed/update/urn:li:activity:7393693049324814336/"
+    }
+  ]
+}
