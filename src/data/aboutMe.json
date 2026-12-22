@@ -1,0 +1,107 @@
+{
+  "name": "Kausar",
+  "fullname": "Kausar Shangareeva",
+  "proffession": "Full-stack developer with six years of design behind me",
+  "contacts": {
+    "mail": "kausyarsh@gmail.com",
+    "whatsapp": "+46 72 022 46 62",
+    "whatsappLink": "https://wa.me/46720224662"
+  },
+  "avatar": {
+    "src": "/Image/ImgHero/Avatar.webp",
+    "alt": "Kausar smiling, with a laptop"
+  },
+  "img": [
+    {
+      "id": "Left",
+      "src": "/Image/ImgHero/AboutStage.webp",
+      "alt": "Kausar speaking into a microphone on stage, in front of a Lovable banner"
+    },
+    {
+      "id": "Middle",
+      "src": "/Image/ImgEvents/kymlinge-win.webp",
+      "alt": "Kausar and her two teammates holding their first place plaques"
+    },
+    {
+      "id": "Right",
+      "src": "/Image/ImgHero/AboutTalk.webp",
+      "alt": "Kausar presenting her app Nexus to an audience"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Who I am",
+      "points": [
+        "I create digital experiences that are both visually appealing and highly functional.",
+        "I spent six years as a freelance [purple:#WebDesigner] in different countries, building projects from scratch in [pink:#Figma].",
+        "==I’m a developer with a designer’s eye: I plan it, design it and code it.=="
+      ]
+    },
+    {
+      "title": "From design to code",
+      "points": [
+        "In 2026 I finished a frontend internship at Swedish Nordic Design AB and completed [green:#Technigo|#/certificates/technigo], a 32-week JavaScript bootcamp.",
+        "I work with [orange:#JavaScript], [blue:#TypeScript], [blue:#React] and [green:#NodeJS].",
+        "I keep learning through online courses in web development and [purple:#AI|#/certificates/ai-skills-4-women]."
+      ]
+    },
+    {
+      "title": "Hackathons and events",
+      "points": [
+        "1st place with the horror game [purple:#KymlingeStation|#/hackathons/kymlinge-station], my first win after 15 hackathons.",
+        "1st place, Best Overall Impact, with [pink:#Memora|#/hackathons/memora], an app idea for people with Alzheimer’s and their families.",
+        "I volunteer at tech events, like [orange:#ExpertsLiveSweden|#/events/experts-live-sweden] and [green:#n8n|#/events/n8n-hackathon]."
+      ]
+    },
+    {
+      "title": "How I work",
+      "points": [
+        "I focus on [blue:#UserFriendly] interfaces and thoughtful [pink:#UX].",
+        "==I enjoy teamwork, and I look for projects where design and code meet.=="
+      ]
+    }
+  ],
+  "facts": [
+    ["Name", "Kausar Shangareeva"],
+    ["Looking for", "Full-stack Developer, Frontend Engineer or UX Engineer"],
+    ["Role", "Full-stack developer (JavaScript)"],
+    ["Lives in", "Stockholm, Sweden"],
+    ["Design", "6 years, freelance"]
+  ],
+  "education": [
+    {
+      "year": "2025 – 2026",
+      "title": "Technigo, JavaScript Development",
+      "text": "A 32-week bootcamp with 11 finished web projects: React, Node.js, JavaScript, TypeScript, CSS and HTML.",
+      "link": "#/certificates/technigo"
+    },
+    {
+      "year": "2016",
+      "title": "School",
+      "text": "Finished secondary school."
+    }
+  ],
+  "experience": [
+    {
+      "year": "Mar – Apr 2026",
+      "title": "Frontend Developer Intern (LIA), Swedish Nordic Design AB",
+      "text": "A 6-week remote internship in Stockholm County.",
+      "points": [
+        "Turned Figma designs into React components and improved the user interface",
+        "Added 3D visual elements to the product",
+        "Wrote the documentation for the frontend work",
+        "Turned ideas into working prototypes"
+      ]
+    },
+    {
+      "year": "2025 – now",
+      "title": "Frontend Developer, freelance",
+      "text": "Real estate websites and landing pages: responsive, fast and tested in different browsers."
+    },
+    {
+      "year": "2018 – 2024",
+      "title": "Web Designer, freelance",
+      "text": "Six years of websites and digital products in Figma, from the client’s first idea to the finished design."
+    }
+  ]
+}

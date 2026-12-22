@@ -1,0 +1,50 @@
+{
+  "events": [
+    {
+      "slug": "n8n-hackathon",
+      "title": "n8n Hackathon",
+      "short": "Event volunteer in Stockholm",
+      "badge": "December 2026",
+      "imgSrc": "/Image/ImgEvents/n8n-hackathon.webp",
+      "imgAlt": "Kausar at the n8n hackathon, with breakfast on the table and teams working behind her",
+      "description": "I volunteered at an n8n hackathon in Stockholm and helped the event team give participants a smooth day.",
+      "points": [
+        "Welcomed and registered attendees, checking guests against the registration list",
+        "Prepared breakfast and helped organize the event space",
+        "Coordinated lunch and pizza distribution",
+        "Supported the event team with on-site logistics"
+      ],
+      "pointsTitle": "What I did",
+      "logo": "/Image/Logos/n8n.webp",
+      "color": "#d63a62",
+      "focus": "50% 40%"
+    },
+    {
+      "slug": "experts-live-sweden",
+      "title": "Experts Live Sweden",
+      "short": "Event volunteer at a Microsoft technology conference",
+      "badge": "October 2026",
+      "imgSrc": "/Image/ImgEvents/experts-live-team.webp",
+      "imgAlt": "Kausar with five other people from the Experts Live Sweden event team",
+      "description": "I was part of the volunteer event team at Experts Live Sweden 2026, a community conference on Microsoft technologies in Stockholm with more than 300 attendees, over 40 speakers and 35 sessions.",
+      "points": [
+        "Registered and checked in attendees, including badge printing",
+        "Welcomed and checked in speakers",
+        "Hosted session rooms: starting on time, timekeeping and attendee counts",
+        "Helped attendees and exhibitors with information",
+        "Set up and packed down the registration area"
+      ],
+      "gallery": [
+        {
+          "src": "/Image/ImgEvents/experts-live-certificate.webp",
+          "alt": "Volunteer certificate from Experts Live Sweden 2026",
+          "caption": "Volunteer certificate, Experts Live Sweden 2026"
+        }
+      ],
+      "pointsTitle": "What I did",
+      "logo": "/Image/Logos/experts-live.webp",
+      "color": "#1b5fa8",
+      "focus": "50% 35%"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "certificates": [
+    {
+      "slug": "technigo",
+      "title": "JavaScript Development",
+      "short": "Technigo bootcamp, including an internship · April 2026",
+      "imgSrc": "/Image/ImgCertificates/technigo.webp",
+      "imgAlt": "Technigo Certificate of Completion, JavaScript Development",
+      "event": "Technigo, August 2025 – April 2026",
+      "description": "A 32-week bootcamp with 11 finished web projects and a 6-week internship. We worked with React, Node.js, JavaScript, TypeScript, CSS and HTML.",
+      "points": [
+        "Frontend Development with JavaScript",
+        "Advanced JavaScript Technologies and TypeScript",
+        "Web Accessibility",
+        "React and Global State Management",
+        "Backend Development with Node.js",
+        "Fullstack JavaScript Projects",
+        "Technical Recruitment Processes",
+        "Internship (LIA)"
+      ],
+      "pointsTitle": "Courses I completed",
+      "logo": "/Image/Logos/technigo.webp",
+      "imgSize": [
+        1060,
+        1500
+      ]
+    },
+    {
+      "slug": "ai-skills-4-women",
+      "title": "AI Skills 4 Women",
+      "short": "Prompt engineering, by Founderz and Microsoft · May 2026",
+      "imgSrc": "/Image/ImgCertificates/ai-skills.webp",
+      "imgAlt": "AI Skills 4 Women certificate from Founderz and Microsoft",
+      "event": "Founderz and Microsoft, May 2026",
+      "description": "An AI training program for women from Founderz and Microsoft. My certificate covers the Prompt Engineering module.",
+      "logo": "/Image/Logos/microsoft.webp",
+      "imgSize": [
+        1287,
+        911
+      ]
+    },
+    {
+      "slug": "udemy-html-css",
+      "title": "Responsive Websites with HTML and CSS",
+      "short": "37.5-hour Udemy course by Jonas Schmedtmann · July 2025",
+      "imgSrc": "/Image/ImgCertificates/udemy-html-css.webp",
+      "imgAlt": "Udemy certificate: Build Responsive Real-World Websites with HTML and CSS",
+      "event": "Udemy, 16 July 2025",
+      "description": "“Build Responsive Real-World Websites with HTML and CSS” by Jonas Schmedtmann: 37.5 hours on building responsive websites.",
+      "tags": [
+        "html",
+        "css"
+      ],
+      "button": [
+        {
+          "name": "verify",
+          "link": "https://ude.my/UC-9c3b9838-d905-4b20-9f75-e2405bd7eb11"
+        }
+      ],
+      "logo": "/Image/Logos/udemy.webp",
+      "imgSize": [
+        1300,
+        967
+      ]
+    },
+    {
+      "slug": "2hero-workplace",
+      "title": "Safe & Healthy Workplace Hackathon",
+      "short": "Hackathon by 2Hero, at Afa Försäkring · June 2026",
+      "imgSrc": "/Image/ImgCertificates/2hero-workplace.webp",
+      "imgAlt": "2Hero certificate: Safe & Healthy Workplace Hackathon",
+      "event": "2Hero, 3 June 2026",
+      "description": "A hackathon about safe and healthy work, by 2Hero with SÄKU and Afa Försäkring in Stockholm.",
+      "button": [
+        {
+          "name": "verify",
+          "link": "https://cillers.credentials.erigo.se/view/694147615419394"
+        }
+      ],
+      "logo": "/Image/Organizers/2hero.webp",
+      "imgSize": [
+        1076,
+        1521
+      ]
+    },
+    {
+      "slug": "2hero-vidda",
+      "title": "Learning Program Generation Hackathon",
+      "short": "Hackathon by 2Hero for Vidda Solutions · May 2026",
+      "imgSrc": "/Image/ImgCertificates/2hero-vidda.webp",
+      "imgAlt": "2Hero certificate: Vidda Solutions Learning Program Generation Hackathon",
+      "event": "2Hero, 21 May 2026",
+      "description": "A hackathon by 2Hero for Vidda Solutions, at Afa Försäkring in Stockholm. Our team built NextCard here.",
+      "button": [
+        {
+          "name": "verify",
+          "link": "https://cillers.credentials.erigo.se/view/693481493583450"
+        }
+      ],
+      "logo": "/Image/Organizers/2hero.webp",
+      "imgSize": [
+        1076,
+        1521
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "hackathons": [
+    {
+      "slug": "memora",
+      "title": "Memora",
+      "short": "Helping people with Alzheimer’s stay close to family",
+      "badge": "Base44 · December 2026",
+      "imgSrc": "/Image/ImgProjects/memora-demo.webp",
+      "imgAlt": "The Memora team showing the demo on a big screen to the audience",
+      "description": "Memora is an app idea that helps people with Alzheimer’s and their families stay connected through memories. It builds on one insight: memories from childhood and youth can stay within reach even when newer ones begin to fade. An AI agent calls the person like a friend, asks about the day and brings back happy memories.",
+      "tags": [
+        "Health Tech",
+        "Concept Development",
+        "Teamwork"
+      ],
+      "team": [
+        {
+          "name": "Neda Nordin",
+          "link": "https://www.linkedin.com/in/nedanordin/"
+        },
+        {
+          "name": "Jana Kalna",
+          "link": "https://www.linkedin.com/in/janakalna/"
+        }
+      ],
+      "button": [
+        {
+          "name": "readarticlelinkedin",
+          "link": "https://lnkd.in/p/dasMbwPF"
+        }
+      ],
+      "logo": "/Image/Logos/memora.svg",
+      "facts": {
+        "Hackathon": "Better Together with Base44",
+        "Organized by": "Base44, with The AI Collective Sweden and ThinkBig Leaders",
+        "When": "14 December 2026",
+        "Length": "3 hours"
+      },
+      "organizerLogo": "/Image/Organizers/base44.webp",
+      "award": "1st place",
+      "trailer": "memora",
+      "images": [
+        {
+          "src": "/Image/ImgProjects/memora-demo.webp",
+          "alt": "The Memora team showing the demo on a big screen to the audience"
+        }
+      ],
+      "awardText": "Best Overall Impact at Better Together with Base44",
+      "myPart": [
+        "Suggested a friendly human face and voice for the AI agent, so that the person feels safe and opens up",
+        "Came up with the video call: a person with dementia only has to press Answer",
+        "Came up with the daily report: calm questions show what the person remembers, and the family stays informed"
+      ]
+    },
+    {
+      "slug": "kymlinge-station",
+      "title": "Kymlinge Station",
+      "short": "First-person horror game in the Stockholm metro",
+      "badge": "Lovable · November 2026",
+      "imgSrc": "/Image/ImgProjects/kymlinge-station.webp",
+      "imgAlt": "The night train in the game, with Stockholm lights outside the windows",
+      "description": "A browser horror game that won 1st place, even though our team was the last to start building. You fall asleep on the last night train in Stockholm and wake up in Kymlinge, the metro station that never opened. Something walks the platforms, and it only moves when you are not looking. Find the emergency exit before it finds you. Best on a computer with the sound on.",
+      "tags": [
+        "javascript",
+        "Three.js",
+        "Web Audio API",
+        "ElevenLabs"
+      ],
+      "button": [
+        {
+          "name": "website",
+          "link": "https://kymlinge-station.netlify.app/"
+        },
+        {
+          "name": "viewcode",
+          "link": "https://github.com/KausarShangareeva/hackathon-kymlinge-station"
+        },
+        {
+          "name": "readarticlelinkedin",
+          "link": "https://lnkd.in/p/djkR42f8"
+        }
+      ],
+      "team": [
+        {
+          "name": "Elizabeth Tesfamikael",
+          "link": "https://www.linkedin.com/in/elizabeth-tesfamikael-a5bbb6182/"
+        },
+        {
+          "name": "Mingus Lion",
+          "link": "https://www.linkedin.com/in/mingus-lion-624482192/"
+        }
+      ],
+      "images": [
+        {
+          "src": "/Image/ImgEvents/kymlinge-win.webp",
+          "alt": "The three team members holding their first place plaques"
+        }
+      ],
+      "logo": "/Image/Logos/kymlinge-station.webp",
+      "facts": {
+        "Hackathon": "Make One Step: Game Hackathon No. 01",
+        "Organized by": "Lovable, with Changers Hub",
+        "Where": "Stockholm",
+        "When": "November 2026",
+        "Length": "24 hours"
+      },
+      "trailer": "kymlinge",
+      "organizerLogo": "/Image/Organizers/lovable.svg",
+      "award": "1st place",
+      "awardText": "Make One Step: Game Hackathon No. 01",
+      "myPart": [
+        "Created the whole opening: the night ride, the woman who sits next to you, her screams and the crash",
+        "Made the station dark and scary: the colours, the blood and its sounds, litter, graffiti and other small details",
+        "The ending was made by my teammate"
+      ]
+    },
+    {
+      "slug": "nextcard",
+      "title": "NextCard",
+      "short": "Compliance training made for each role",
+      "badge": "2Hero · May 2026",
+      "imgSrc": "/Image/ImgProjects/nextcard.webp",
+      "imgAlt": "NextCard start page: Generate role-based compliance training, automatically",
+      "description": "A prototype that turns the EU anti-money-laundering regulation into short training courses for each job role, such as AML officers or branch managers. Our team went from a whiteboard sketch to a working product in under 48 hours.",
+      "tags": [
+        "nextjs",
+        "reactjs",
+        "typescript",
+        "tailwind"
+      ],
+      "button": [
+        {
+          "name": "website",
+          "link": "https://next-card-eta.vercel.app/"
+        },
+        {
+          "name": "viewcode",
+          "link": "https://github.com/KausarShangareeva/hackathon-nextcard"
+        }
+      ],
+      "team": [
+        {
+          "name": "Begimai",
+          "link": "https://www.linkedin.com/in/begimai-satarova-725237200/"
+        },
+        {
+          "name": "Salim",
+          "link": "https://www.linkedin.com/in/salim-s-319727252/"
+        },
+        {
+          "name": "Aakash",
+          "link": "https://www.linkedin.com/in/aakash-doli-51424a228"
+        },
+        {
+          "name": "Shansa",
+          "link": "https://www.linkedin.com/in/shansa-akbar"
+        }
+      ],
+      "logo": "/Image/Logos/nextcard.webp",
+      "facts": {
+        "Hackathon": "Vidda Solutions Learning Program Generation Hackathon",
+        "Organized by": "2Hero",
+        "Where": "Afa Försäkring, Stockholm",
+        "When": "May 2026",
+        "Length": "48 hours"
+      },
+      "organizerLogo": "/Image/Organizers/2hero.webp",
+      "trailer": "nextcard",
+      "images": [
+        {
+          "src": "/Image/ImgProjects/nextcard.webp",
+          "alt": "NextCard start page: Generate role-based compliance training, automatically"
+        }
+      ],
+      "myPart": [
+        "Designed and built the whole website: how it looks and how it works for the user",
+        "My teammates worked on the AI and the search in the legal text (RAG)"
+      ]
+    },
+    {
+      "slug": "clearday",
+      "title": "Clearday",
+      "short": "AI chief of staff for your email",
+      "badge": "{Tech: Europe} · October 2026",
+      "imgSrc": "/Image/ImgProjects/clearday-demo.webp",
+      "imgAlt": "The Clearday board open on a laptop at the hackathon, next to a cup of coffee",
+      "description": "Our team entry for the {Tech: Europe} Agentic AI Hack. Clearday connects Gmail and Outlook, sorts new emails into folders, and gives you a daily briefing with tasks and deadlines. It can write draft replies, but it never sends an email by itself: you always make the final decision.",
+      "tags": [
+        "javascript",
+        "nodejs",
+        "Express",
+        "Gemini API"
+      ],
+      "button": [
+        {
+          "name": "viewcode",
+          "link": "https://github.com/KausarShangareeva/hackathon-clearday"
+        }
+      ],
+      "images": [
+        {
+          "src": "/Image/ImgProjects/clearday-demo.webp",
+          "alt": "The Clearday board open on a laptop at the hackathon, next to a cup of coffee"
+        },
+        {
+          "src": "/Image/ImgProjects/clearday-start.webp",
+          "alt": "Clearday start page: One inbox for everything that matters"
+        }
+      ],
+      "logo": "/Image/Logos/clearday.webp",
+      "facts": {
+        "Hackathon": "{Tech: Europe} Agentic AI Hack",
+        "Organized by": "{Tech: Europe}, with Google DeepMind and Norrsken",
+        "Where": "Stockholm",
+        "When": "3 October 2026",
+        "Length": "12 hours"
+      },
+      "organizerLogo": "/Image/Organizers/tech-europe.svg",
+      "trailer": "clearday",
+      "myPart": [
+        "Designed and built the whole interface: the folders, the board and the daily briefing"
+      ]
+    }
+  ]
+}

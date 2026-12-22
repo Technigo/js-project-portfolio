@@ -1,0 +1,200 @@
+{
+  "kymlinge": {
+    "url": "kymlinge-station.netlify.app",
+    "background": "linear-gradient(150deg, #123c3a, #0b2226 55%, #5a1420)",
+    "label": "Kymlinge Station trailer with real gameplay and sound: the night train with a woman who sits next to you, the crash, the closed station, a creature that comes closer each time you blink, and the exit.",
+    "captions": [
+      [
+        0,
+        "Kymlinge Station"
+      ],
+      [
+        2,
+        "The last night train in Stockholm"
+      ],
+      [
+        3.7,
+        "You are not alone"
+      ],
+      [
+        5,
+        "Something is wrong"
+      ],
+      [
+        6.8,
+        "The crash"
+      ],
+      [
+        7.8,
+        "You wake up in a station that never opened"
+      ],
+      [
+        10.4,
+        "Follow the signs to the exit"
+      ],
+      [
+        14.6,
+        "Look at it, and it stands still"
+      ],
+      [
+        16.4,
+        "Blink, and it comes closer"
+      ],
+      [
+        18.5,
+        "Get out before it finds you"
+      ]
+    ],
+    "sound": true,
+    "start": 2.0
+  },
+  "memora": {
+    "url": "memora",
+    "background": "linear-gradient(150deg, #7c5a4c, #a87d66 50%, #7a2c50)",
+    "label": "Memora trailer with sound: Ingrid answers a video call from Daniel, who asks about her breakfast and her wedding day. Her daughter then gets a short report. All data is an example.",
+    "captions": [
+      [
+        0.0,
+        "Memora"
+      ],
+      [
+        2.0,
+        "A friendly call, every day"
+      ],
+      [
+        17.0,
+        "It asks about today"
+      ],
+      [
+        25.8,
+        "It brings back happy memories"
+      ],
+      [
+        47.1,
+        "The family sees how she is doing"
+      ]
+    ],
+    "sound": true,
+    "start": 1.75
+  },
+  "nextcard": {
+    "url": "next-card-eta.vercel.app",
+    "background": "linear-gradient(150deg, #2f239e, #5a49d8 55%, #8f7bf0)",
+    "label": "NextCard trailer: sign in with the demo key, see the overview, filter the employees and open a training course.",
+    "captions": [
+      [
+        0,
+        "Compliance training for each role"
+      ],
+      [
+        5.9,
+        "See the whole company at once"
+      ],
+      [
+        11.8,
+        "Follow each employee"
+      ],
+      [
+        16.9,
+        "Courses built from the law"
+      ]
+    ],
+    "start": 0
+  },
+  "clearday": {
+    "url": "Clearday",
+    "background": "linear-gradient(150deg, #1f3f4b, #3f7280 55%, #7aa7a4)",
+    "label": "Clearday trailer with sample emails: choose folders, connect four inboxes, see the sorted board and read the daily briefing.",
+    "captions": [
+      [
+        0,
+        "An AI chief of staff for your email"
+      ],
+      [
+        2.2,
+        "Tell it who you are"
+      ],
+      [
+        5.2,
+        "It suggests your folders"
+      ],
+      [
+        14.9,
+        "Every email in the right folder"
+      ],
+      [
+        19.2,
+        "Your day, in one briefing"
+      ]
+    ],
+    "start": 0
+  },
+  "qalamflow": {
+    "url": "qalamflow.com",
+    "background": "linear-gradient(150deg, #063d2e, #0b6a4c 55%, #18a876)",
+    "label": "QalamFlow trailer: add four courses to a weekly plan and print it as a PDF.",
+    "captions": [
+      [
+        0,
+        "Plan your whole week"
+      ],
+      [
+        2.0,
+        "Click a time, choose a course"
+      ],
+      [
+        19.8,
+        "Print it as a PDF"
+      ]
+    ],
+    "start": 0
+  },
+  "residences": {
+    "url": "difc-zabeel.netlify.app",
+    "background": "linear-gradient(150deg, #3b2f2a, #6d5648 55%, #a78a70)",
+    "label": "Residences DIFC trailer: gallery, floor plans, amenities and the dark theme.",
+    "captions": [
+      [
+        0,
+        "A landing page for a luxury tower"
+      ],
+      [
+        2.9,
+        "Gallery"
+      ],
+      [
+        7.0,
+        "Floor plans in feet or metres"
+      ],
+      [
+        12.7,
+        "Amenities"
+      ],
+      [
+        15.7,
+        "Light and dark theme"
+      ]
+    ],
+    "start": 0
+  },
+  "nexus": {
+    "url": "nexus-friend-map.lovable.app",
+    "background": "linear-gradient(150deg, #2a1d5c, #5b3fa8 55%, #b05fb4)",
+    "label": "Nexus trailer: a map of friends, choosing interests and seeing who comes to an event.",
+    "captions": [
+      [
+        0,
+        "Nexus keeps your circle"
+      ],
+      [
+        4.4,
+        "Pick what you are into"
+      ],
+      [
+        10.0,
+        "See who will be there"
+      ]
+    ],
+    "start": 0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "skills": [
+    {
+      "title": "Frontend",
+      "tags": ["html", "css", "javascript", "typescript", "reactjs", "Flexbox", "ES6", "React Hooks"]
+    },
+    { "title": "Backend", "tags": ["nodejs", "MongoDB", "APIs"] },
+    {
+      "title": "Design",
+      "tags": [
+        "figma",
+        "adobephotoshop",
+        "adobeillustrator",
+        "Web Accessibility",
+        "User-Friendly Interfaces",
+        "Branding"
+      ]
+    },
+    {
+      "title": "Ways of working",
+      "tags": [
+        "github",
+        "slack",
+        "Pair Programming",
+        "Mobile Programming",
+        "Agile Methodology",
+        "Strategy",
+        "Process Design",
+        "Concept Development"
+      ]
+    }
+  ]
+}
